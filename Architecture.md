@@ -1,4 +1,4 @@
-![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/server-client.png)
+![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/client-server.png)
 
 ### Serveur
 Le serveur fourni plusieurs services:
