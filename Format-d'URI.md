@@ -7,7 +7,7 @@ Réponse:
 ```
 {
     "@odata.context": "serviceRoot/$metadata#People",
-    "@odata.nextLink": "serviceRoot/People?%24skiptoken=8",
+    "@odata.nextLink": "serviceRoot/People?%24skiptoken=10&%24top=10",
     "value": [
         {
             "UserName": "tototiti",
