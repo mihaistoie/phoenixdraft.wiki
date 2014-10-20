@@ -1,6 +1,6 @@
 On essaye(sans espoir de reussir) d'utiliser odata.
 
-### Requesting Entity Collections
+### Demander une liste des ressources
 `GET serviceRoot/People`
 
 Réponse: 
@@ -53,7 +53,7 @@ Réponse:
     ]
 }
 ```
-### Requesting an Individual Entity by ID
+### Demander une ressource
 
 
 `GET serviceRoot/People('tototiti')`
