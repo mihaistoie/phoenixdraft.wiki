@@ -1,6 +1,6 @@
 ![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/server-client.png)
 
-Le serveur d'applicatio n
+Le serveur met 
 
 ### Serveur
 ### Client 
