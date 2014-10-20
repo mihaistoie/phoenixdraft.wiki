@@ -10,15 +10,15 @@ Réponse:
     "@odata.nextLink": "serviceRoot/People?%24skiptoken=8",
     "value": [
         {
-            "@odata.id": "serviceRoot/People('russellwhyte')",
+            "@odata.id": "serviceRoot/People('toto')",
             "@odata.etag": "W/\"08D1694BD49A0F11\"",
-            "@odata.editLink": "serviceRoot/People('russellwhyte')",
-            "UserName": "russellwhyte",
-            "FirstName": "Russell",
-            "LastName": "Whyte",
+            "@odata.editLink": "serviceRoot/People('tototiti')",
+            "UserName": "tototiti",
+            "FirstName": "toto",
+            "LastName": "titi",
             "Emails": [
-                "Russell@example.com",
-                "Russell@contoso.com"
+                "toto@example.com",
+                "toto@contoso.com"
             ],
             "AddressInfo": [
                 {
