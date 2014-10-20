@@ -1,11 +1,15 @@
 ![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/server-client.png)
 
 ### Serveur
-Le serveur fourni  plusieurs types des services:
+Le serveur fourni plusieurs services:
 
-* des données (verbes GET/PUT/POST/DELETE) - nocache
-* la description des données - cache
-* "templates" (la description de l'interface utilisateur) - cache 
+* données (verbes GET/PUT/POST/DELETE) 
+* meta-donnes (la description des données) 
+* "templates" (la description de l'interface utilisateur) 
 
 ### Client 
-Le rôle de client c’est de fournir une interface utilisateur html5 moderne.
+Le rôle de client c’est de fournir une interface utilisateur html5 moderne. A terme on peut imaginer (pour certaines fonctionnalités)  des clients natifs (win/android/ios).
+
+
+
+
