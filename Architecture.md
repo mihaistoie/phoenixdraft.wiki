@@ -1,1 +1,1 @@
-![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/cs.png)
+![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/server-client.png)
