@@ -1,4 +1,9 @@
-On essaye(sans espoir de reussir) d'utiliser odata.
+On essaye respecter protocole odata.
+* le format d'URI
+* pour collections ($filter, $orderby, $top, $skip) 
+* pour entités 
+
+
 
 ### Demander une liste des ressources
 `GET serviceRoot/People`
