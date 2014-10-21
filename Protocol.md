@@ -1,4 +1,4 @@
 Protocol
 * [Format d'URI](./Format-d'URI)
-* [Les Métadonées](./Les-Métadonées)
+* [Les métadonées](./Les-Métadonées)
 
