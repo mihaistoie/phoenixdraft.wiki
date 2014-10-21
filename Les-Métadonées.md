@@ -178,10 +178,11 @@ Les type `array`:
   "Emails": {
      "$type": "array",
      "$item": {
-	"$type": "string",
-	"$format": "email"
+       "$type": "string",
+       "$format": "email"
      }
   }
+
 ```
 Les type `object`: 
 
