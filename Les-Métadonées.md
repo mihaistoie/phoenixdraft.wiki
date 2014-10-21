@@ -172,9 +172,8 @@ Les type énuméré:
 Les type `array`: 
 
 ```
-  /* 
-  * Array of string 
-  */
+  // Array of string 
+
   "Emails": {
      "$type": "array",
      "$item": {
