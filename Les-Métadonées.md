@@ -8,7 +8,7 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
 
 **Demander le prototype d'une entité**
 
-`GET serviceRoot/$prototype#People`
+`GET serviceRoot/$prototype#People/$entity`
 
 
 ### Les types simples
