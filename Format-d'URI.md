@@ -1,7 +1,7 @@
 On essaye respecter protocole odata.
 * le format d'URI
-* pour collections ($filter, $orderby, $top, $skip) 
-* pour entités 
+  * pour collections ($filter, $orderby, $top, $skip) 
+  * pour entités 
 
 
 
