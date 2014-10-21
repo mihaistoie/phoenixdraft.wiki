@@ -6,6 +6,71 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
 
 `GET serviceRoot/$prototype#People`
 
+```
+{
+    "$properties": {
+        "value": {
+            "$type": "array",
+            "$item": {
+                "$type": "object",
+                "$properties": {
+                    "UserName": {
+                        "$type": "string",
+                        "$title": "User Name"
+                    },
+                    "FirstName": {
+                        "$type": "string",
+                        "$title": "First Name"
+                    },
+                    "LastName": {
+                        "$type": "string",
+                        "$title": "First Name"
+                    },
+                    "Gender": {
+                        "$type": "string",
+                        "$enums": [
+                            {
+                                "$value": "male",
+                                "$title": "Male"
+                            },
+                            {
+                                "$value": "female",
+                                "$title": "Female"
+                            }
+                        ]
+                    },
+                    "Emails": {
+                        "$type": "array",
+                        "$item": {
+                            "$type": "string",
+                            "$format": "email"
+                        }
+                    },
+                    "AddressInfo": {
+                        "$type": "array",
+                        "$item": {
+                            "$type": "object",
+                            "$properties": {
+                                "Address": {
+                                    "$type": "string",
+                                    "$title": "Address "
+                                },
+                                "City": {
+                                    "$type": "string",
+                                    "$item": {
+                                        "$properties": {}
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
 **Demander le prototype d'une entité**
 
 `GET serviceRoot/$prototype#People/$entity`
