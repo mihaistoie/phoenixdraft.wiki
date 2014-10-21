@@ -20,6 +20,8 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
                     },
                     "FirstName": {
                         "$type": "string",
+                        "$sortable": true,
+                        "$filtrable": true, 
                         "$title": "First Name"
                     },
                     "LastName": {
