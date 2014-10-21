@@ -142,14 +142,14 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
 
 Pour spécifier le type d’une propriété on utilise `$type`.
 Les type simples: 
-* string
-* int
-* number
-* date
-* datetime
+* `string`
+* `int`
+* `number`
+* `date`
+* `datetime`
 
 Les type blob: 
-* image
+* `image`
 
 Les type énuméré: 
 
@@ -171,6 +171,18 @@ Les type énuméré:
 
 Les type `array`: 
 
+```
+  /* 
+  * Array of string 
+  */
+  "Emails": {
+     "$type": "array",
+     "$item": {
+	"$type": "string",
+	"$format": "email"
+     }
+  }
+```
 Les type `object`: 
 
 
