@@ -172,8 +172,7 @@ Les type énuméré:
 Les type `array`: 
 
 ```
-  // Array of string 
-
+  // Array of strings
   "Emails": {
      "$type": "array",
      "$item": {
@@ -185,5 +184,44 @@ Les type `array`:
 ```
 Les type `object`: 
 
+```
+  "Address": {
+     "$type": "object",
+     "$item": {
+       "$properties": {
+            "Address1": {
+                 "$type": "string"
+             },
+            "Address2": {
+                 "$type": "string"
+             }
+        }
+     }
+  }
+
+```
 
 ### Les relations
+
+**Relation de type référence**
+
+`GET serviceRoot/$prototype#Address/$entity`
+
+Réponse: 
+```
+{
+	"$properties": {
+		"UserName": {
+			"$type": "string",
+			"$title": "User Name"
+		},
+		"FirstName": {
+			"$type": "string",
+			"$title": "First Name"
+		}
+        }
+}
+```
+
+
+
