@@ -140,4 +140,7 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
 		
 ### Les types simples
 
+Pour spécifier le type d’une propriété on utilise `$type`
+
+
 ### Les relations
