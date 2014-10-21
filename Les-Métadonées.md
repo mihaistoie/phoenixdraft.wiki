@@ -2,7 +2,7 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
 
 * [Le format d’URI](#le-format-duri-) 
 * [Les types simples](#les-types-simples) 
-* [Le format d’URI](#les-relations) 
+* [Les relations](#les-relations) 
 
 ### Le format d’URI :
 
