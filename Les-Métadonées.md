@@ -1,5 +1,8 @@
 En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonnées on va implémenter me propre protocole plus adapté  aux besoins d’une interface utilisateur.
 
+* [Le format d’URI](#fu) 
+
+
 ### Le format d’URI :
 
 **Demander le prototype d'une liste des ressources**
