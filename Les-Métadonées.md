@@ -1,7 +1,7 @@
 En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonnées on va implémenter me propre protocole plus adapté  aux besoins d’une interface utilisateur.
 
 * [Le format d’URI](#le-format-duri-) 
-* [Les types simples](#les-types-simples) 
+* [Les types](#les-types) 
 * [Les relations](#les-relations) 
 
 ### Le format d’URI :
@@ -138,9 +138,40 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
 }
 ```
 		
-### Les types simples
+### Les types
 
-Pour spécifier le type d’une propriété on utilise `$type`
+Pour spécifier le type d’une propriété on utilise `$type`.
+Les type simples: 
+* string
+* int
+* number
+* date
+* datetime
+
+Les type blob: 
+* image
+
+Les type énuméré: 
+
+```
+"Gender": {
+	"$type": "string",
+	"$enums": [
+		{
+			"$value": "male",
+			"$title": "Male"
+		},
+		{
+			"$value": "female",
+			"$title": "Female"
+		}
+	]
+}
+```
+
+Les type `array`: 
+
+Les type `object`: 
 
 
 ### Les relations
