@@ -12,7 +12,7 @@ L’utilisateur saisie la famille "MBU_IMP"
 ![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/bien-cfn-2.png)
 
 
-**Règles de propagation  à appliquées :** 
+**Règles de propagation appliquées :** 
 
 1/ AfterFamilleChanged
 ```
@@ -30,4 +30,24 @@ if (Bien.CodeCategorie is null) {
 ```
 Les règles sont exécutées dans serveur.  
 
+
 ### Règle de propagation d'interface
+
+Exemple : Financements/Emprunt : Préfinancement 
+
+Quand change le mode de préfinancement il y a des champs qui deviennent visibles: 
+
+![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/emprumut-pref-1.png)
+
+![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/emprumut-pref-2.png)
+
+**Règles de interface appliquées :** 
+
+1/AfterModePrefinancementChanged
+
+```
+var hasPref = (Emprunt. ModePrefinancement != non) ;
+Emprunt.State.TauxPrefi.IsHidden = !hasPref ; 
+Emprunt.State.IntPrefi.IsHidden = !hasPref ;
+Emprunt.Actions.CalculatePrefi.State.IsHidden= !hasPref ;	
+```
