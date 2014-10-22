@@ -12,6 +12,7 @@ L’utilisateur saisie la famille "MBU_IMP"
 
 
 **Règles de propagation  à appliquées :** 
+
 1/ AfterFamilleChanged
 ```
 if (Bien.CodeNature is null) {
@@ -19,7 +20,6 @@ if (Bien.CodeNature is null) {
   Bien.CodeNature = Famille.CodeNature;
 }
 ```
-
 2/ AfterNatureChanged
 ```
 if (Bien.CodeCategorie is null) {
