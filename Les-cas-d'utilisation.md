@@ -28,7 +28,8 @@ if (Bien.CodeCategorie is null) {
    Bien.CodeCategorie = Nature.CodeCategorie;
 }
 ```
-Les règles sont exécutées dans serveur.  
+
+**_Les règles sont exécutées dans serveur. _** 
 
 
 ### Règle de propagation d'interface
@@ -51,3 +52,5 @@ Emprunt.State.TauxPrefi.IsHidden = !hasPref ;
 Emprunt.State.IntPrefi.IsHidden = !hasPref ;
 Emprunt.Actions.CalculatePrefi.State.IsHidden= !hasPref ;	
 ```
+
+**_Il faut avoir la possibilité de écrire de réglés d'interface._**
