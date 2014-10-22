@@ -1,6 +1,6 @@
 * [Règle de propagation simple](#r%C3%A8gle-de-propagation-simple)
 * [Règle de propagation d'interface](#r%C3%A8gle-de-propagation-dinterface)
-* Règle de action
+* [Règle de action](#r%C3%A8gle-de-action)
 
 ### Règle de propagation simple
 Exemple : Patrimoine/Fiche Bien : Saisie de catégorie, nature, famille    
@@ -47,13 +47,20 @@ Quand change le mode de préfinancement il y a des champs qui deviennent visible
 1/AfterModePrefinancementChanged
 
 ```
-var hasPref = (Emprunt. ModePrefinancement != non) ;
-Emprunt.State.TauxPrefi.IsHidden = !hasPref ; 
-Emprunt.State.IntPrefi.IsHidden = !hasPref ;
-Emprunt.Actions.CalculatePrefi.State.IsHidden= !hasPref ;	
+var hasPref = (Emprunt.ModePrefinancement != non);
+Emprunt.State.TauxPrefi.IsHidden = !hasPref; 
+Emprunt.State.IntPrefi.IsHidden = !hasPref;
+Emprunt.Actions.CalculatePrefi.State.IsHidden = !hasPref;	
 ```
 
 **_Il faut avoir la possibilité de écrire de réglés d'interface._**
-
+* [Règle de propagation simple](#r%C3%A8gle-de-propagation-simple)
 
 ###Règle de action
+Une réglé d'action c'est une méthode qui est appelé quand l’utilisateur appuie sur un button (link).
+
+Exemples: 
+* Financements/Emprunt: l'utilisateur appuie sur le link qui calcule le tableau de remboursement
+* Patrimoine/Bien: l'utilisateur appuie sur le link qui fait la mise en service
+
+En fonction de l’état d’objet il faut avoir la possibilité de programmer ...   
