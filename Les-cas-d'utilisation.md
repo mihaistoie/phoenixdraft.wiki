@@ -28,3 +28,5 @@ if (Bien.CodeCategorie is null) {
 }
 ```
 Les règles sont exécutées dans serveur.  
+
+### Règle de propagation complexe
