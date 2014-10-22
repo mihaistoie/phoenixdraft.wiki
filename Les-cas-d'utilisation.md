@@ -8,12 +8,10 @@ Initial les champs catégorie, nature, famille sont vides :
 ![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/bien-cfn-1.png)
 
 L’utilisateur saisie la famille "MBU_IMP"
-
 ![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/bien-cfn-2.png)
 
 
 **Règles de propagation  à appliquées :** 
-
 1/ AfterFamilleChanged
 ```
 if (Bien.CodeNature is null) {
@@ -29,3 +27,4 @@ if (Bien.CodeCategorie is null) {
    Bien.CodeCategorie = Nature.CodeCategorie;
 }
 ```
+
