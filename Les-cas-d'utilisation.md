@@ -29,7 +29,7 @@ if (Bien.CodeCategorie is null) {
 }
 ```
 
-**_Les règles sont exécutées dans serveur. _** 
+**_Les règles sont exécutées dans serveur._** 
 
 
 ### Règle de propagation d'interface
