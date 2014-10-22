@@ -50,7 +50,7 @@ Quand change le mode de préfinancement il y a des champs qui deviennent visible
 var hasPref = (Emprunt.ModePrefinancement != non);
 Emprunt.State.TauxPrefi.IsHidden = !hasPref; 
 Emprunt.State.IntPrefi.IsHidden = !hasPref;
-Emprunt.Actions.CalculatePrefi.State.IsHidden = !hasPref;	
+Emprunt.ActionsState.CalculatePrefi.IsHidden = !hasPref;	
 ```
 
 **_Il faut avoir la possibilité de écrire de réglés d'interface._**
@@ -65,4 +65,4 @@ Exemples:
 
 En fonction de l’état d’objet on peut modifier l’état de l'action:
 
-`Bien.Actions.MiseEnService.State.IsDisabled = true;`
+`Bien.ActionsState.MiseEnService.IsDisabled = true;`
