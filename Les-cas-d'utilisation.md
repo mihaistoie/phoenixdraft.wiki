@@ -14,18 +14,18 @@ L’utilisateur saisie la famille "MBU_IMP"
 
 **Règles de propagation appliquées :** 
 
-1/ AfterFamilleChanged
-```
-if (Bien.CodeNature is null) {
-  var Famille = LoadFamilleByCode(Bien.CodeFamille);
-  Bien.CodeNature = Famille.CodeNature;
-}
-```
-2/ AfterNatureChanged
+1/ AfterNatureChanged
 ```
 if (Bien.CodeCategorie is null) {
    var Nature = LoadNatureByCode(Bien.CodeNature);
    Bien.CodeCategorie = Nature.CodeCategorie;
+}
+```
+2/ AfterFamilleChanged
+```
+if (Bien.CodeNature is null) {
+  var Famille = LoadFamilleByCode(Bien.CodeFamille);
+  Bien.CodeNature = Famille.CodeNature;
 }
 ```
 
