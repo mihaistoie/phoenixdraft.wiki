@@ -1,5 +1,5 @@
 * [Règle de propagation simple](#r%C3%A8gle-de-propagation-simple)
-* [Règle de propagation d'interface](#r%C3%A8gle-de-propagation-d'interface)
+* [Règle de propagation d'interface](#r%C3%A8gle-de-propagation-dinterface)
 * Règle de action
 
 ### Règle de propagation simple
