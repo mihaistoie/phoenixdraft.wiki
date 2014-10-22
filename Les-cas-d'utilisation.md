@@ -1,5 +1,6 @@
 * [Règle de propagation simple](#r%C3%A8gle-de-propagation-simple)
 * [Règle de propagation complexe](#r%C3%A8gle-de-propagation-complexe)
+* Règle de action
 
 ### Règle de propagation simple
 Exemple : Patrimoine/Fiche Bien : Saisie de catégorie, nature, famille    
