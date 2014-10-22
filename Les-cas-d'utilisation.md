@@ -27,4 +27,4 @@ if (Bien.CodeCategorie is null) {
    Bien.CodeCategorie = Nature.CodeCategorie;
 }
 ```
-
+Les règles sont exécutées dans serveur.  
