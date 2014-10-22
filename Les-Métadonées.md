@@ -81,12 +81,12 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
                 {
                     "Name": "male",
                     "Title": "Male",
-                    "value": 0
+                    "Value": 0
                 },
                 {
                     "Name": "female",
                     "Title": "Female",
-                    "value": 1
+                    "Value": 1
                 }
             ]
         }
