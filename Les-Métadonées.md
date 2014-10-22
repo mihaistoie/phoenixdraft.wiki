@@ -6,222 +6,95 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
 
 ### Le format d’URI :
 
-**Demander le prototype d'une liste des ressources**
-
-`GET serviceRoot/$prototype#People`
-
-```
-{
-    "$properties": {
-        "value": {
-            "$type": "array",
-            "$item": {
-                "$type": "object",
-                "$properties": {
-                    "UserName": {
-                        "$type": "string",
-                        "$title": "User Name"
-                    },
-                    "FirstName": {
-                        "$type": "string",
-                        "$sortable": true,
-                        "$filtrable": true, 
-                        "$title": "First Name"
-                    },
-                    "LastName": {
-                        "$type": "string",
-                        "$title": "First Name"
-                    },
-                    "Gender": {
-                        "$type": "string",
-                        "$enums": [
-                            {
-                                "$value": "male",
-                                "$title": "Male"
-                            },
-                            {
-                                "$value": "female",
-                                "$title": "Female"
-                            }
-                        ]
-                    },
-                    "Emails": {
-                        "$type": "array",
-                        "$item": {
-                            "$type": "string",
-                            "$format": "email"
-                        }
-                    },
-                    "AddressInfo": {
-                        "$type": "array",
-                        "$item": {
-                            "$type": "object",
-                            "$properties": {
-                                "Address": {
-                                    "$type": "string",
-                                    "$title": "Address "
-                                },
-                                "City": {
-                                    "$type": "string",
-                                    "$item": {
-                                        "$properties": {}
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
-}
-```
-
 **Demander le prototype d'une entité**
 
 `GET serviceRoot/$prototype#People/$entity`
 
 ```
 {
-	"$properties": {
+	"Key": [
+		{
+			"Name": "UserName"
+		}
+	],
+	"Properties": {
 		"UserName": {
-			"$type": "string",
-			"$title": "User Name"
+			"Type": "Edm.String",
+			"MaxLength": 10,
+			"Title": "User Name"
 		},
 		"FirstName": {
-			"$type": "string",
-			"$title": "First Name"
+			"Type": "Edm.String",
+			"Title": "First Name"
 		},
 		"LastName": {
-			"$type": "string",
-			"$title": "First Name"
+			"Type": "Edm.String",
+			"Title": "First Name"
 		},
 		"Gender": {
-			"$type": "string",
-			"$enums": [
-				{
-					"$value": "male",
-					"$title": "Male"
-				},
-				{
-					"$value": "female",
-					"$title": "Female"
-				}
-			]
+			"Title": "Gender",
+			"Type": "GenderEnum"
 		},
 		"Emails": {
-			"$type": "array",
-			"$item": {
-				"$type": "string",
-				"$format": "email"
-			}
+			"Title": "Email Adresses",
+			"Type": "Collection(Edm.String)"
 		},
 		"AddressInfo": {
-			"$type": "array",
-			"$item": {
-				"$type": "object",
-				"$properties": {
-					"Address": {
-						"$type": "string",
-						"$title": "Address "
-					},
-					"City": {
-						"$type": "string",
-						"$item": {
-							"$properties": {}
-						}
-					}
-				}
-			}
+			"Type": "Collection(AddressInfo)"
 		}
-	}
-}
-```
-		
-### Les types
-
-Pour spécifier le type d’une propriété on utilise `$type`.
-Les type simples: 
-* `string`
-* `int`
-* `number`
-* `date`
-* `datetime`
-
-Les type blob: 
-* `image`
-
-Les type énuméré: 
-
-```
-"Gender": {
-	"$type": "string",
-	"$enums": [
-		{
-			"$value": "male",
-			"$title": "Male"
-		},
-		{
-			"$value": "female",
-			"$title": "Female"
-		}
-	]
-}
-```
-
-Les type `array`: 
-
-```
-  // Array of strings
-  "Emails": {
-     "$type": "array",
-     "$item": {
-       "$type": "string",
-       "$format": "email"
-     }
-  }
-
-```
-Les type `object`: 
-
-```
-  "Address": {
-     "$type": "object",
-     "$item": {
-       "$properties": {
-            "Address1": {
-                 "$type": "string"
-             },
-            "Address2": {
-                 "$type": "string"
-             }
+	},
+    "Types": {
+        "AddressInfo": {
+            "Properties": {
+                "Address": {
+                    "Type": "Edm.String",
+                    "Title": "Address"
+                },
+                "City": {
+                    "Type": "City",
+                    "Title": "City"
+                }
+            }
+        },
+        "City": {
+            "Properties": {
+                "CountryRegion": {
+                    "Type": "Edm.String",
+                    "Title": "Country Region"
+                },
+                "Name": {
+                    "Type": "Edm.String",
+                    "Title": "Name"
+                },
+                "Region": {
+                    "Type": "Edm.String",
+                    "Title": "Region"
+                }
+            }
         }
-     }
-  }
-
-```
-
-### Les relations
-
-**Relation de type référence**
-
-`GET serviceRoot/$prototype#Address/$entity`
-
-Réponse: 
-```
-{
-	"$properties": {
-		"UserName": {
-			"$type": "string",
-			"$title": "User Name"
-		},
-		"FirstName": {
-			"$type": "string",
-			"$title": "First Name"
-		}
+    },
+    "Enums": {
+        "GenderEnum": {
+            "Type": "Edm.Int32",
+            "IsFlags": false,
+            "Members": [
+                {
+                    "Name": "male",
+                    "Title": "Male",
+                    "value": 0
+                },
+                {
+                    "Name": "female",
+                    "Title": "Female",
+                    "value": 1
+                }
+            ]
         }
+    }
 }
+
 ```
+
 
 
 
