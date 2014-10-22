@@ -6,7 +6,8 @@ Exemple : Patrimoine/Fiche Bien : Saisie de catégorie, nature, famille
 
 Initial les champs catégorie, nature, famille sont vides : 
 L’utilisateur saisie la famille « MBU_IMP »
-Règles de propagation  à appliquer : 
+
+**Règles de propagation  à appliquer :** 
 
 1/ AfterFamilleChanged
 ```
