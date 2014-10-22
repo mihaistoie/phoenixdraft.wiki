@@ -6,9 +6,41 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
 
 ### Le format d’URI :
 
+
+`GET serviceRoot/People('tototiti')`
+
+Réponse:
+
+```
+{
+    "@odata.context": "serviceRoot/$metadata#People/$entity",
+    "@odata.id": "serviceRoot/People('russellwhyte')",
+    "@odata.etag": "W/\"08D1694BF26D2BC9\"",
+    "@odata.editLink": "serviceRoot/People('tototiti')",
+    "UserName": "tototiti",
+    "FirstName": "Toto",
+    "LastName": "Titi",
+    "Emails": [
+        "toto@example.com",
+        "toto@contoso.com"
+    ],
+    "AddressInfo": [
+        {
+            "Address": "187 Suffolk Ln.",
+            "City": {
+                "CountryRegion": "United States",
+                "Name": "Boise",
+                "Region": "ID"
+            }
+        }
+    ],
+    "Gender": 0
+}
+```
+
 **Demander le prototype d'une entité**
 
-`GET serviceRoot/$prototype#People/$entity`
+`GET serviceRoot/$metadata#People/$entity`
 
 ```
 {
