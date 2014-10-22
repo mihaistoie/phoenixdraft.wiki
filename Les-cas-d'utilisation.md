@@ -63,4 +63,6 @@ Exemples:
 * Financements/Emprunt: l'utilisateur appuie sur le link qui calcule le tableau de remboursement
 * Patrimoine/Bien: l'utilisateur appuie sur le link qui fait la mise en service
 
-En fonction de l’état d’objet il faut avoir la possibilité de programmer ...   
+En fonction de l’état d’objet on peut modifier l’état de l'action:
+
+`Bien.Actions.MiseEnService.State.IsDisabled = true;`
