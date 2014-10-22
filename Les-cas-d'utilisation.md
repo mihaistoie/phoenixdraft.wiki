@@ -1,5 +1,5 @@
 * [Règle de propagation simple](#r%C3%A8gle-de-propagation-simple)
-* [Règle de propagation complexe](#r%C3%A8gle-de-propagation-complexe)
+* [Règle de propagation d'interface](#r%C3%A8gle-de-propagation-d'interface)
 * Règle de action
 
 ### Règle de propagation simple
@@ -30,4 +30,4 @@ if (Bien.CodeCategorie is null) {
 ```
 Les règles sont exécutées dans serveur.  
 
-### Règle de propagation complexe
+### Règle de propagation d'interface
