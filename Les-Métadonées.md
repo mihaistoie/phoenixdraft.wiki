@@ -6,6 +6,7 @@ En lieu d’utiliser le protocole odata ($metadata) pour obtenir des métadonné
 
 ### Le format d’URI :
 
+**Les donées**
 
 `GET serviceRoot/People('tototiti')`
 
@@ -38,7 +39,7 @@ Réponse:
 }
 ```
 
-**Demander le prototype d'une entité**
+**Les métadonées**
 
 `GET serviceRoot/$metadata#People/$entity`
 
