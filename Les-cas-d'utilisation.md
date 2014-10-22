@@ -54,3 +54,6 @@ Emprunt.Actions.CalculatePrefi.State.IsHidden= !hasPref ;
 ```
 
 **_Il faut avoir la possibilité de écrire de réglés d'interface._**
+
+
+###Règle de action
