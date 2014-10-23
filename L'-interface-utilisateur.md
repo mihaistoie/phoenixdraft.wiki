@@ -11,9 +11,13 @@ Types des formulaires :
 
 * Formulaire type "wizard"
 
- Pour demander une interface utilisateur on utilise toujours le protocole OData:
+Pour demander une interface utilisateur on utilise toujours le protocole OData:
 
 `serverRoot/ui('ui_name')`
+
+  
+
+
 
 
 
