@@ -36,7 +36,7 @@ if (Bien.CodeNature is null) {
 
 Exemple : Financements/Emprunt : Préfinancement 
 
-Quand change le mode de préfinancement il y a des champs qui deviennent visibles: 
+Quand on change le mode de préfinancement il y a des champs qui deviennent visibles: 
 
 ![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/emprumut-pref-1.png)
 
