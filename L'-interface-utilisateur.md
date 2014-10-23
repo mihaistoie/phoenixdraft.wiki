@@ -15,7 +15,7 @@ Pour demander une interface utilisateur on utilise toujours le protocole OData:
 
 `serverRoot/ui('ui_name')`
 
-Le [réponse](./Interface-utilisateur-par-exemple) représente une description de l'interface.
+Le [réponse](./L'interface-utilisateur-par-exemple) représente une description de l'interface.
 
   
 
