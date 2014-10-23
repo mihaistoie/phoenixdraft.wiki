@@ -15,6 +15,8 @@ Pour demander une interface utilisateur on utilise toujours le protocole OData:
 
 `serverRoot/ui('ui_name')`
 
+Le interface représente
+
   
 
 
