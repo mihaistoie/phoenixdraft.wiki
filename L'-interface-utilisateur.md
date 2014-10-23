@@ -9,7 +9,15 @@ Types des formulaires :
   * Mode modification 
   * Mode création
 
-* Formulaire type wizard 
+* Formulaire type "wizard"
+
+ Pour demander une interface utilisateur on utilise toujours le protocole OData:
+
+`serverRoot/ui('ui_name')`
+
+
+
+
   
 
 
