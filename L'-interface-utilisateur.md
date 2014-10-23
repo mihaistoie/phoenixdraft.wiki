@@ -15,7 +15,7 @@ Pour demander une interface utilisateur on utilise toujours le protocole OData:
 
 `serverRoot/ui('ui_name')`
 
-Le interface représente
+Le [réponse](./) représente une description de l'interface composé en deux parties: le layout   et le databinding.
 
   
 
