@@ -1,3 +1,13 @@
+## L' interface utilisateur
+Pour  _construire_ une interface on a besoin de :
+* La description de l’interface (layout) 
+* La description de model (schema) 
+
+Pour _exécuter_ une interface on a besoin de:
+* L’Interface (layout + schema)
+* Les données 
+* La description contextuelle de model 
+
 Types des formulaires :
 
 * Liste 
@@ -25,7 +35,4 @@ Le [réponse](./L'interface-utilisateur-par-exemple) représente une description
 
 
   
-
-
-
 
