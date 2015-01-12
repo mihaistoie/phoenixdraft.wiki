@@ -4,5 +4,5 @@ Liste des biens
 
 Pour afficher une liste le client a besoin:
 * Les données : le format d’URI  
-* Schéma des données (les types, les champs filtrables, les champs sortables, etc.) 
+* Les métadonnées (les types, les champs filtrables, les champs sortables, etc.) 
 * La description d’l’interface utilisateur (colonnes  affichées, l’ordre des colonnes …)  
