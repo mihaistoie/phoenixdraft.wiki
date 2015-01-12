@@ -1,6 +1,6 @@
 ## L' interface utilisateur
 Pour  _construire_ une interface on a besoin de :
-* La description de l’interface (layout) 
+* [La description de l’interface (layout)](./L'interface-utilisateur-par-exemple) 
 * La description de model (schema) 
 
 Pour _exécuter_ une interface on a besoin de:
