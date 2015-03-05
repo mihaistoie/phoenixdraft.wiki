@@ -1,10 +1,19 @@
+Each widget can have one or more datasets: 
+
+
+```
+"datasets": {
+   "data1": { "$type": "odata" /*.. */},
+   "data2": { "$type": "odata" /*.. */}
+}
+```
 
 ```
 {
-    "$type": "basic/odata/...",  /* type of data set */
+    "$type": "basic/odata/...",  /* type of dataset */
     "$default": null, /* default data*/
     "$triggers": ["$load", "user-op-changed"], /* list of events that triggers  execution of dataset*/
-    "$params": { }, /* input params for dataset */ 
+    "$params": { }, /* input params binding for dataset */ 
     "$output": { }, /* output binding */ 
 }
 
@@ -15,6 +24,7 @@
 always "$params" is null or undefined
 //1 for "$type" = odata
 
+```
 {
     "entity": "SPO_MARCHE", /*   "entity": {"$type":"value", "$value": "SPO_MARCHE"} */
     "$top": 4, /* "$top": {"$type":"value", "$value": 1} */
@@ -27,4 +37,4 @@ always "$params" is null or undefined
     }
 
 }
-//1 for "$type" = basic
+```
