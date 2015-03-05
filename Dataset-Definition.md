@@ -13,7 +13,7 @@ Example of dataset:
 ```
 "data1": {
     "$type": "basic/odata/...",  /* type of dataset */
-    "$default": null, /* default data*/
+    "$data": null, /* default data*/
     /* list of events that triggers  execution of dataset*/
     "$triggers": ["$load", "user-op-changed"], 
     "$params": { }, /* input params binding for dataset */ 
