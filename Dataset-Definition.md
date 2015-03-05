@@ -20,15 +20,16 @@ Example of dataset:
 }
 
 ```
-## ``$type``
+### ``$type``
 Supported datasets: 
 * "basic" used for memory data
 * "odata" service odata
 
-## ``$params``
-//1 for "$type" = basic
-always "$params" is null or undefined
-//1 for "$type" = odata
+### ``$params``
+For a "basic" dataset,  ``$params`` always  is null or undefined
+
+
+Example  for "odata" datasets: 
 
 ```
 {
