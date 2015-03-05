@@ -1,0 +1,30 @@
+
+```
+{
+    "$type": "basic/odata/...",  /* type of data set */
+    "$default": null, /* default data*/
+    "$triggers": ["$load", "user-op-changed"], /* list of events that triggers  execution of dataset*/
+    "$params": { }, /* input params for dataset */ 
+    "$output": { }, /* output binding */ 
+}
+
+```
+
+//$params 
+//1 for "$type" = basic
+always "$params" is null or undefined
+//1 for "$type" = odata
+
+{
+    "entity": "SPO_MARCHE", /*   "entity": {"$type":"value", "$value": "SPO_MARCHE"} */
+    "$top": 4, /* "$top": {"$type":"value", "$value": 1} */
+    "$skip": 5, /* "$skip": {"$type":"value", "$value": 1} */
+    "$orderby": "lib", /* "$skip": {"$type":"value", "$value": 1} */
+    "$filter": {
+        "$left" : {"type": "literal", "value": 'idop'}
+        "$op" : "eq",
+        "$right" : {"type": "string" "value": {}}
+    }
+
+}
+//1 for "$type" = basic
