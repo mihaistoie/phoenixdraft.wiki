@@ -10,11 +10,12 @@ Each widget can have one or more datasets:
 
 Example of dataset: 
 
+
 ```
 "data1": {
     "$type": "basic/odata/...",  /* type of dataset */
     "$data": null, /* default data*/
-    /* list of events that triggers  execution of dataset*/
+     // list of events that triggers  execution of dataset
     "$triggers": ["$load", "user-op-changed"], 
     "$params": { }, /* input params binding for dataset */ 
     "$output": { }, /* output binding */ 
