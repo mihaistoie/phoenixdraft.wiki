@@ -33,10 +33,10 @@ Example  for "odata" datasets:
 
 ```
 {
-    "entity": "SPO_MARCHE", /*   "entity": {"$type":"value", "$value": "SPO_MARCHE"} */
-    "$top": 4, /* "$top": {"$type":"value", "$value": 1} */
-    "$skip": 5, /* "$skip": {"$type":"value", "$value": 1} */
-    "$orderby": "lib", /* "$skip": {"$type":"value", "$value": 1} */
+    "entity": "SPO_MARCHE", /* "entity": {"$type":"value", "$value": "SPO_MARCHE"} */
+    "$top": 4,              /* "$top": {"$type":"value", "$value": 4} */
+    "$skip": 5,             
+    "$orderby": "lib",      
     "$filter": {
         "$left" : {"type": "literal", "value": 'idop'}
         "$op" : "eq",
