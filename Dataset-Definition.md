@@ -8,6 +8,8 @@ Each widget can have one or more datasets:
 }
 ```
 
+Example of dataset: 
+
 ```
 {
     "$type": "basic/odata/...",  /* type of dataset */
@@ -18,8 +20,12 @@ Each widget can have one or more datasets:
 }
 
 ```
+## ``$type``
+Supported datasets: 
+* "basic" used for memory data
+* "odata" service odata
 
-//$params 
+## ``$params``
 //1 for "$type" = basic
 always "$params" is null or undefined
 //1 for "$type" = odata
