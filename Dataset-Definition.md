@@ -50,28 +50,34 @@ Example  for "odata" datasets:
 
 ### ``$output``
 
-Describes how is bound the result of dataset execution.
+Describes how  the result of dataset execution is mapped to output.
 
 Let's assume that result is: 
 ```
 {
-   "name": "Jhon"
+   "name": "John"
 }
 ```
-The result ($data)  is binded to entire output: 
+No mapping: 
+
+```
+"$output": null
+
+// Output: 
+{"name": "John"}
+
+```
+
+
+Custom mapping: 
 
 ```
 "$output": {
-   "$self": "$data"
+   "nom": "$data.name" // $data is result of dataset execution
 }
-```
 
+// Output: 
+{"nom": "John"}
 
-Custom output formating 
-
-```
-"$output": {
-   "$self": "$data"
-}
 ```
 
