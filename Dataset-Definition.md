@@ -28,7 +28,7 @@ Supported datasets:
 * "odata" service odata
 
 ### ``$params``
-For a "basic" dataset,  ``$params`` always  is null or undefined
+For a "basic" dataset,  ``$params`` is always  null or undefined
 
 
 Example  for "odata" datasets: 
