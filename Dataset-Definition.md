@@ -35,14 +35,14 @@ Example  for "odata" datasets:
 
 ```
 "$params": {
-    "entity": "SPO_MARCHE", /* "entity": {"value": "SPO_MARCHE"} */
-    "$top": 4,              /* "$top": { "value": 4} */
+    "entity": "SPO_MARCHE", /* "entity": {"type":"string" "value": "SPO_MARCHE"} */
+    "$top": 4,              /* "$top": { "type":"int" "value": 4} */
     "$skip": 5,             
     "$orderby": "lib",      
     "$filter": {
         "$left" : {"type": "literal", "value": 'idop'}
         "$op" : "eq",
-        "$right" : {"type": "string" "value": {"type":"expression", value:"$url.idop"}}
+        "$right" : {"type": "string" "value": {"type":"string", value:"$url.idop"}}
     }
 
 }
