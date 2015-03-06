@@ -40,9 +40,9 @@ Example  for "odata" datasets:
     "$skip": 5,             
     "$orderby": "lib",      
     "$filter": {
-        "$left" : {"type": "literal", "value": 'idop'}
+        "$left" : 'idop',
         "$op" : "eq",
-        "$right" : {"type": "string" "value": {"type":"string", value:"$url.idop"}}
+        "$right" : {"type": "string", value:"$url.idop"}
     }
 
 }
