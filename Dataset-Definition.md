@@ -35,8 +35,8 @@ Example  for "odata" datasets:
 
 ```
 "$params": {
-    "entity": "SPO_MARCHE", /* "entity": {"$type":"value", "$value": "SPO_MARCHE"} */
-    "$top": 4,              /* "$top": {"$type":"value", "$value": 4} */
+    "entity": "SPO_MARCHE", /* "entity": {"type":"value", "value": "SPO_MARCHE"} */
+    "$top": 4,              /* "$top": {"type":"value", "value": 4} */
     "$skip": 5,             
     "$orderby": "lib",      
     "$filter": {
