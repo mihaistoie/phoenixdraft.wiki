@@ -18,7 +18,8 @@ Example of dataset:
      // list of events that triggers  execution of dataset
     "$triggers": ["$load", "user-op-changed"], 
     "$params": { }, /* input params binding for dataset */ 
-    "$output": { }, /* output binding */ 
+    "$output": { }, /* output binding */,
+    "$emit": "user-op-event"
 }
 
 ```
