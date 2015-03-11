@@ -26,7 +26,7 @@ Example of dataset:
 ### ``$type``
 Supported datasets: 
 * "basic" used for memory data
-* "odata" service odata
+* "odata" odata service 
 
 ### ``$params``
 For a "basic" dataset,  ``$params`` is always  null or undefined
