@@ -18,6 +18,7 @@ Example of dataset:
      // list of events that triggers  execution of dataset
     "$triggers": ["$load", "user-op-changed"], 
     "$params": { }, /* input params binding for dataset */ 
+    "$search": { }, /* search settings for odata */ 
     "$output": { }, /* output binding */,
     "$emit": "user-op-event"
 }
@@ -48,6 +49,16 @@ Example  for "odata" datasets:
 
 }
 ```
+### ``$search``
+Search settings for some(mgdis) odata providers. 
+
+```
+"$search": {
+    "field": "commune",
+    "type": "string"        
+}
+```
+
 
 ### ``$output``
 
