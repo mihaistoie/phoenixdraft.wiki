@@ -18,7 +18,6 @@ Example of dataset:
      // list of events that triggers  execution of dataset
     "$triggers": ["$load", "user-op-changed"], 
     "$params": { }, /* input params binding for dataset */ 
-    "$search": { }, /* search settings for odata */ 
     "$output": { }, /* output binding */,
     "$emit": "user-op-event"
 }
@@ -40,7 +39,7 @@ Example  for "odata" datasets:
     "entity": "SPO_MARCHE", /* "entity": {"type":"string" "value": "SPO_MARCHE"} */
     "$top": 4,              /* "$top": { "type":"int" "value": 4} */
     "$skip": 5,
-    "$search": "john",
+    "$search": {"field": "commune", "type": "string"},
     "$orderby": "lib",      
     "$filter": {
         "$left" : 'idop',
@@ -50,16 +49,7 @@ Example  for "odata" datasets:
 
 }
 ```
-### ``$search``
-Search settings for some (mgdis) odata providers. Otherwise we use params.$search
-
-```
-"$search": {
-    "field": "commune",
-    "type": "string"        
-}
-```
-
+* ``$search`` Search settings for some (mgdis) odata providers. Otherwise we use params.$search
 
 ### ``$output``
 
