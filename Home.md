@@ -5,3 +5,7 @@ Welcome to the phoenixdraft wiki!
  * [Protocol] (./Protocol)
  * [L' interface utilisateur](./L'-interface-utilisateur)
  * [Les cas d'utilisation] (./Les-cas-d'utilisation)
+
+Wiki SMS V2
+
+* SMS (./Phoenix-SMS)
