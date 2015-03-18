@@ -26,7 +26,7 @@ Examples:
 
 ```
 {{date | phoenix-date}}       // '2013-06-10T00:00:00Z' --> 6/10/2013
-{{date | phoenix-long-date}} // '2013-06-10T00:00:00Z' --> 10 June, 2013
+{{date | phoenix-long-date}}  // '2013-06-10T00:00:00Z' --> 10 June, 2013
 
 ```
 
