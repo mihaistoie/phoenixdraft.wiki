@@ -8,4 +8,4 @@ Welcome to the phoenixdraft wiki!
 
 Wiki SMS V2
 
-* SMS (./Phoenix-SMS)
+* [SMS] (./Phoenix-SMS)
