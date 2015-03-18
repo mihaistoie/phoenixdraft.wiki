@@ -10,7 +10,7 @@ We use angular filters to format numbers and datetimes.
 Examples: 
 
 ```
-{{amount || phoenix-currency}}      // 1289.33 --> 12 89.33
+{{amount | phoenix-currency}}      // 1289.33 --> 12 89.33
 {{amount | phoenix-currency:true}} // 1289.33 --> $12 89.33
 
 {{number | phoenix-number }}        // 1289.332 --> 12 89.33
