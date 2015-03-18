@@ -19,8 +19,8 @@ Examples:
 ```
 ### Format Dates
 
-* `phoenix-date` formats a date
-* `phoenix-long-date` formats a date using long format
+* `phoenix-date` formats a date (using short date format)
+* `phoenix-long-date` formats a date  (using long date format)
 
 Examples: 
 
