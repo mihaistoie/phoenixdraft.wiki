@@ -15,7 +15,6 @@ Examples:
 
 {{number | phoenix-number }}        // 1289.332 --> 1 289.33
 {{number | phoenix-number:3,'%'}}   // 1289.3323 --> 1 289.332%
-
 ```
 ### Format Dates
 
@@ -27,7 +26,6 @@ Examples:
 ```
 {{date | phoenix-date}}       // '2013-06-10T00:00:00Z' --> 6/10/2013
 {{date | phoenix-long-date}}  // '2013-06-10T00:00:00Z' --> 10 June, 2013
-
 ```
 
 
