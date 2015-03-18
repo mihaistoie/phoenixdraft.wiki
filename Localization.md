@@ -5,8 +5,8 @@ We use angular filters to format numbers and datetimes.
 ### Format Numbers
 
 
-* `phoenix-currency:showCurrencySymbol` formats a number as a currency 
-* `phoenix-number:decimalPlaces, symbol`formats a number
+* `phoenix-currency:showSymbol` formats a number as a currency 
+* `phoenix-number:places, symbol` formats a number
 
 
 Examples: 
