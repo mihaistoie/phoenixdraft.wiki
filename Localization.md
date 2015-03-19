@@ -36,7 +36,7 @@ Example:
 (function ($p) {
     var amount = 1289.33;
     console.log($p.locale.money(amount)); // 1 289.33
-    console.log($p.locale.money(amount, tru)); // $ 1 289.33
+    console.log($p.locale.money(amount, true)); // $ 1 289.33
 
     var number = 1289.3323;
     console.log($p.locale.decimal(number, 2)); // 1 289.33
