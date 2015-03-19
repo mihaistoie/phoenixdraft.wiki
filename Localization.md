@@ -4,28 +4,28 @@ We use angular filters to format numbers and datetimes.
 
 ### Format Numbers
 
-* `phoenix-currency:showSymbol` formats a number as a currency 
-* `phoenix-number:places, symbol` formats a number
+* `money:showSymbol` formats a number as a currency 
+* `decimal:places, symbol` formats a number
 
 Examples: 
 
 ```
-{{amount | phoenix-currency}}      // 1289.33 --> 1 289.33
-{{amount | phoenix-currency:true}} // 1289.33 --> $1 289.33
+{{amount | money}}      // 1289.33 --> 1 289.33
+{{amount | money:true}} // 1289.33 --> $1 289.33
 
-{{number | phoenix-number }}        // 1289.332 --> 1 289.33
-{{number | phoenix-number:3,'%'}}   // 1289.3323 --> 1 289.332%
+{{number | decimal }}        // 1289.332 --> 1 289.33
+{{number | decimal:3,'%'}}   // 1289.3323 --> 1 289.332%
 ```
 ### Format Dates
 
-* `phoenix-date` formats a date (using short date format)
-* `phoenix-long-date` formats a date  (using long date format)
+* `shortdate` formats a date (using short date format)
+* `longdate` formats a date  (using long date format)
 
 Examples: 
 
 ```
-{{date | phoenix-date}}       // '2013-06-10T00:00:00Z' --> 6/10/2013
-{{date | phoenix-long-date}}  // '2013-06-10T00:00:00Z' --> 10 June, 2013
+{{date | shortdate}} // '2013-06-10T00:00:00Z' --> 6/10/2013
+{{date | longdate}}  // '2013-06-10T00:00:00Z' --> 10 June, 2013
 ```
 
 ### Formating numbers and dates in Javascript
