@@ -28,4 +28,19 @@ Examples:
 {{date | phoenix-long-date}}  // '2013-06-10T00:00:00Z' --> 10 June, 2013
 ```
 
+### Formating numbers and dates in Javascript
+
+Example:
+
+```
+(function ($p) {
+    var amount = 1289.33;
+    console.log($p.locale.money(amount)); // 1 289.33
+    console.log($p.locale.money(amount, tru)); // $ 1 289.33
+    var number = 1289.3323;
+    console.log($p.locale.decimal(number, 2)); // 1 289.33
+    console.log($p.locale.decimal(number, 3, '%')); // $ 1 289.332%
+
+})(Phoenix);
+```
 
