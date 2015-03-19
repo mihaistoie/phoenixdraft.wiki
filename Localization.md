@@ -55,21 +55,21 @@ Example:
 
 Example:
 ```
-    var desc =  {
-        amount: {type:"money"},
-        date: {type:"date"},
-        title: {type:"string"}
-    };
-    var o = { amount:1253.111,  title: "A", date : "2014-12-31T00:00:00Z"};
-    var a = [
-             { amount:1253.111,  title: "A", date : "2014-12-31T00:00:00Z" }, 
-             { amount:1253.111,  title: "B", date : "2014-12-01T00:00:00Z"}
-     ];
+var desc =  {
+    amount: {type:"money"},
+    date: {type:"date"},
+    title: {type:"string"}
+};
+var o = { amount:1253.111,  title: "A", date : "2014-12-31T00:00:00Z"};
+var a = [
+         { amount:1253.111,  title: "A", date : "2014-12-31T00:00:00Z" }, 
+         { amount:1253.111,  title: "B", date : "2014-12-01T00:00:00Z"}
+ ];
 
-    $l.locale.format(desc, o);
-    // o =  { amount="$ 1 253.11", title="A", date="12/31/2014"}
+$l.locale.format(desc, o);
+// o =  { amount="$ 1 253.11", title="A", date="12/31/2014"}
 
-    $l.locale.format(desc, a);
-    // a = [{ amount="$ 1 253.11", title="A", date="12/31/2014"}, 
-    //      { amount="$ 1 253.11", title="B", date="12/1/2014"}]
+$l.locale.format(desc, a);
+// a = [{ amount="$ 1 253.11", title="A", date="12/31/2014"}, 
+//      { amount="$ 1 253.11", title="B", date="12/1/2014"}]
 ```
