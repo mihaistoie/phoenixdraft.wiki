@@ -12,6 +12,22 @@ Example of link:
 ```
 "operation": {
     "$page": "avancement",  /* link to page avancement */
-    "$data": null, /* default data*/
+    "$search": {/*.. */},  /* search parth of location */
+```
+### Links on lists 
+
+Example : 
+```
+"links": {
+  "default": {
+    "$page": "operations",
+    "$search": [
+      {
+         "left": "idcommune",
+	 "right": "$item.idcommune"
+      }
+    ]
+  }
 }
+```
 
