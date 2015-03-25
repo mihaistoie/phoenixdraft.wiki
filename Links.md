@@ -20,14 +20,16 @@ Example :
 ```
 "links": {
   "default": {
-    "$page": "operations",
+    "$page": "cities",
     "$search": [
       {
-         "left": "idcommune",
-	 "right": "$item.idcommune"
+         "left": "city",
+         "right": "$item.city"
       }
     ]
   }
 }
+
+//generated link: #/cities?city=London
 ```
 
