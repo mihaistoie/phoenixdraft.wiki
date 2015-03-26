@@ -62,6 +62,7 @@ Example :
 
 //In html:  
 
-<a href="link://link1">Communes</a>
+<a href="#" data-phoenix-href="link://link1">Communes</a>
+<div data-phoenix-href="link://link1">Communes</div>
 ```
 
