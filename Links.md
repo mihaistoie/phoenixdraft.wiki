@@ -48,4 +48,20 @@ Example :
 ```
 
 #### Links by name
-???
+
+You can reference a link defined in widget:
+
+Example : 
+
+```
+//widget config
+"links": {
+   "link1": {  /*.. */},
+   "link2": { /*.. */}
+}
+
+//In html:  
+
+<a href="pagename://link1">Communes</a>
+```
+
