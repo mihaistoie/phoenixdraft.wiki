@@ -23,6 +23,7 @@ Example of link:
          },
      ],  
     "$replace": true  /* Don't add current page in browsing history  */
+}
 ```
 ### Links on lists 
 
