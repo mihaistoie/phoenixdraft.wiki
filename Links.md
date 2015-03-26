@@ -62,6 +62,6 @@ Example :
 
 //In html:  
 
-<a href="page://link1">Communes</a>
+<a href="link://link1">Communes</a>
 ```
 
