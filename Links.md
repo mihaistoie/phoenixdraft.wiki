@@ -12,7 +12,17 @@ Example of link:
 ```
 "operation": {
     "$page": "avancement",  /* link to page avancement */
-    "$search": {/*.. */},  /* search parth of location */
+    "$search": [ /* search part of location */
+         {  
+             "left": "idope",
+             "right": "datasetop.id" /* use dataset "datasetop"   */
+         },
+         {  
+             "left": "idcommune",
+             "right": "$url.idcommune" /* use query field  idcommune  */
+         },
+     ],  
+    "$replace": true  /* Don't add current page in browsing history  */
 ```
 ### Links on lists 
 
