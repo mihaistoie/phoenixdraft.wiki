@@ -35,7 +35,9 @@ Example :
 
 ### Links on widgets
 
-#### Links by url        
+#### Links by url  
+
+Allow to add a link to a page.       
 
 Example : 
 
@@ -44,3 +46,6 @@ Example :
 <button data-phoenix-href="page://communes?replace=true&xxx=typologie.nblogtcoll">Communes</button>
 
 ```
+
+#### Links by name
+???
