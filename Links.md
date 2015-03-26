@@ -33,3 +33,14 @@ Example :
 //generated link: #/cities?city=London
 ```
 
+### Links on widgets
+
+#### Links by url        
+
+Example : 
+
+```
+<a href="page://communes?replace=true&xxx=typologie.nblogtcoll">Communes</a>
+<button data-phoenix-href="page://communes?replace=true&xxx=typologie.nblogtcoll">Communes</button>
+
+```
