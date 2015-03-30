@@ -1,1 +1,3 @@
-Icons on title
+Add links (as icons) on the widget header: 
+
+''
