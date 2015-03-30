@@ -1,4 +1,4 @@
-Widget Settings  (./Widget Settings)
+[Widget Settings] (./Widget Settings)
 
 * [Datasets](./Dataset-Definition)
 * [Links](./Links)
