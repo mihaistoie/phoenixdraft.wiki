@@ -11,7 +11,8 @@ Example of link:
 
 ```
 "operation": {
-    "$page": "avancement",  /* link to page avancement */
+    "$page": "avancement",  /* link to page avancement */,
+    "$icon": "camera/..." 
     "$search": [ /* search part of location */
          {  
              "left": "idope",
