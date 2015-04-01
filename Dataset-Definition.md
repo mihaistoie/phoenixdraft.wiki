@@ -19,6 +19,7 @@ Example of dataset:
     "$triggers": ["$load", "user-op-changed"], 
     "$params": { }, /* input params binding for dataset */ 
     "$output": { }, /* output binding */,
+    "$default": true, /* default dataset */,
     "$emit": "user-op-event"
 }
 
