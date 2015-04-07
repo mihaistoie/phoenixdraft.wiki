@@ -53,6 +53,8 @@ Example  for "odata" datasets:
 ```
 * ``$search`` Search settings for some (mgdis) odata providers. Otherwise we use params.$search
 
+In the above example we use $url.idop to refer  the search part of url.(for /xxx?idop=1000   $url.idop = 1000)
+
 ### ``$output``
 
 Describes how  the result of dataset execution is mapped to output.
