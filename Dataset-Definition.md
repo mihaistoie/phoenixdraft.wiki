@@ -91,7 +91,7 @@ Custom mapping:
 ```
 
 ### ``$emit`` && ``$updateurl``
-For ``odata`` datasets when une resource is selected, dataset can emit an event or can upadate a part of uri.
+For ``odata`` datasets when en resource is selected, dataset can emit an event or can upadate a part of uri.
 
 Example: 
 
@@ -101,7 +101,6 @@ Example:
    "title": "$item.tile"
 }
 
-// Output: 
-{"nom": "John"}
+// Uri:  xxx?code=15278&title=Alpha
 
 ```
