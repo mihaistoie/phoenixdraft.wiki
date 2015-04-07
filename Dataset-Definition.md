@@ -20,7 +20,8 @@ Example of dataset:
     "$params": { }, /* input params binding for dataset */ 
     "$output": { }, /* output binding */,
     "$default": true, /* default dataset */,
-    "$emit": "user-op-event"
+    "$emit": "user-op-event", /* emit this event when an item is selected*/ 
+    "$updateUrl": {}, /* update search part of url when an item is selected */ 
 }
 
 ```
@@ -56,8 +57,6 @@ Example  for "odata" datasets:
 * ``$url`` URI search part
 In the above example we use $url.idop to refer  the search part of url.(for /xxx?idop=1000   $url.idop = 1000)
 
-* ``$mem`` Global memory variable
-
 ### ``$output``
 
 Describes how  the result of dataset execution is mapped to output.
@@ -91,3 +90,18 @@ Custom mapping:
 
 ```
 
+### ``$emit`` && ``$updateurl``
+For ``odata`` datasets when une resource is selected, dataset can emit an event or can upadate a part of uri.
+
+Example: 
+
+```
+"$updateUrl": {
+   "code": "$item.code",
+   "title": "$item.tile"
+}
+
+// Output: 
+{"nom": "John"}
+
+```
