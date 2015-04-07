@@ -28,6 +28,7 @@ Example of dataset:
 Supported datasets: 
 * "basic" used for memory data
 * "odata" odata service 
+* "menu" menu service (returns a json description of menu) 
 
 ### ``$params``
 For a "basic" dataset,  ``$params`` is always  null or undefined
