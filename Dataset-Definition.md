@@ -97,7 +97,7 @@ Example:
 
 ```
 "$updateUrl": {
-   "code": "$item.code",
+   "code": "$item.code", // $item is the selected item
    "title": "$item.tile"
 }
 
