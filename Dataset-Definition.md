@@ -21,7 +21,6 @@ Example of dataset:
     "$output": { }, /* output binding */,
     "$default": true, /* default dataset */,
     "$emit": "user-op-event", /* emit this event when an item is selected*/ 
-    "$updateUrl": {}, /* update search part of url when an item is selected */ 
     "$updateMem": {}, /* update a global memory variable when item is selected */ 
 }
 
@@ -91,9 +90,8 @@ Custom mapping:
 
 ```
 
-### ``$emit`` && ``$updateUrl`` && ``$updateMem``
-For ``odata`` datasets when en resource is selected or loaded, dataset can emit an event or can update a part of 
-uri.
+### ``$emit`` &&  && ``$updateMem``
+For ``odata`` datasets when en resource is selected or loaded, dataset can emit an event or can update a global variable.
 
 Example: 
 
@@ -106,16 +104,14 @@ Example:
     "$loaded": "allitems-loaded", // when items are loaded dataset emits "allitems-loaded"
     "$changed": "item-selected" // when an item is selected dataset emits "item-selected"
 }
-
-
-// Uri:  xxx?code=15278&title=Alpha
 ```
+
 Example: 
 
 ```
-"$updateUrl": {
+"$updateMem": {
    "code": "$item.code", // $item is the selected item
    "title": "$item.tile"
 }
-// Uri:  xxx?code=15278&title=Alpha
+
 ```
