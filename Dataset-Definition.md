@@ -102,8 +102,8 @@ Example:
 
 //complex
 "$emit": {
-    "$load": "allitems-loaded", // when items are loaded dataset emits "allitems-loaded"
-    "$change": "item-selected" // when an item is selected dataset emits "item-selected"
+    "$loaded": "allitems-loaded", // when items are loaded dataset emits "allitems-loaded"
+    "$changed": "item-selected" // when an item is selected dataset emits "item-selected"
 }
 
 
