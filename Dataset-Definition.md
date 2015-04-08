@@ -22,6 +22,7 @@ Example of dataset:
     "$default": true, /* default dataset */,
     "$emit": "user-op-event", /* emit this event when an item is selected*/ 
     "$updateUrl": {}, /* update search part of url when an item is selected */ 
+    "$updateMem": {}, /* update a global memory variable when item is selected */ 
 }
 
 ```
@@ -90,7 +91,7 @@ Custom mapping:
 
 ```
 
-### ``$emit`` && ``$updateurl``
+### ``$emit`` && ``$updateUrl`` && ``$updateMem``
 For ``odata`` datasets when en resource is selected or loaded, dataset can emit an event or can update a part of 
 uri.
 
