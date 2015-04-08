@@ -91,8 +91,24 @@ Custom mapping:
 ```
 
 ### ``$emit`` && ``$updateurl``
-For ``odata`` datasets when en resource is selected, dataset can emit an event or can upadate a part of uri.
+For ``odata`` datasets when en resource is selected or loaded, dataset can emit an event or can update a part of 
+uri.
 
+Example: 
+
+```
+//simple
+"$emit": "item-selected" // when an item is selected dataset emits "item-selected"
+
+//complex
+"$emit": {
+    "$load": "allitems-loaded", // when items are loaded dataset emits "allitems-loaded"
+    "$change": "item-selected" // when an item is selected dataset emits "item-selected"
+}
+
+
+// Uri:  xxx?code=15278&title=Alpha
+```
 Example: 
 
 ```
@@ -100,7 +116,5 @@ Example:
    "code": "$item.code", // $item is the selected item
    "title": "$item.tile"
 }
-
 // Uri:  xxx?code=15278&title=Alpha
-
 ```
