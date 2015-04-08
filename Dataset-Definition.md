@@ -20,8 +20,8 @@ Example of dataset:
     "$params": { }, /* input params binding for dataset */ 
     "$output": { }, /* output binding */,
     "$default": true, /* default dataset */,
-    "$emit": "user-op-event", /* emit this event when an item is selected*/ 
-    "$updateMem": {}, /* update a global memory variable when item is selected */ 
+    "$emit": {...}, /* emit this event when an item is selected or the dataset is loaded*/ 
+
 }
 
 ```
@@ -101,10 +101,18 @@ Example:
 
 //complex
 "$emit": {
-    "$loaded": "allitems-loaded", // when items are loaded dataset emits "allitems-loaded"
-    "$changed": "item-selected" // when an item is selected dataset emits "item-selected"
+     // when items are loaded dataset emits "all-items-loaded"
+    "$loaded": { 
+          name: "all-items-loaded"
+    },
+    // when an item is selected dataset emits "item-selected"
+    "$changed": {
+           name: "item-selected",
+           $updateMem": { ... }
+     }
 }
 ```
+"$updateMem": {}, /* update a global memory variable when item is selected */ 
 
 Example: 
 
