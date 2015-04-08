@@ -103,11 +103,11 @@ Example:
 "$emit": {
      // when items are loaded dataset emits "all-items-loaded"
     "$loaded": { 
-          name: "all-items-loaded"
+          $name: "all-items-loaded"
     },
     // when an item is selected dataset emits "item-selected"
     "$changed": {
-           name: "item-selected",
+           $name: "item-selected",
            $updateMem": { ... }
      }
 }
