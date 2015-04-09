@@ -90,7 +90,7 @@ Custom mapping:
 
 ```
 
-### ``$emit`` &&  && ``$updateMem``
+### ``$emit`` &&  ``$updateMem``
 For ``odata`` datasets when en resource is selected or loaded, dataset can emit an event or can update a global variable.
 
 Example: 
