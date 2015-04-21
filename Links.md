@@ -1,5 +1,5 @@
 
-Each widget can have one or more internal links ( links to application page) : 
+Each widget can have one or more internal links ( links to a  page) : 
 
 ```
 "links": {
