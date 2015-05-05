@@ -30,9 +30,19 @@ Check out from `https://sermilsvn.salviadev.local/svn/Master/LOAN_IMMO/trunk/Web
 
 # Install third-party libraries
 
-Run your command shell. Go in the folder `phoenix-seed`.
+Go in the folder `phoenix-seed` and run the following commands.
 
-`
+```
   npm install
   bower install
-`
+```
+
+# Stat the application server
+
+Go in the folder `phoenix-seed` and run the following command:
+
+```
+  iojs  app.js
+```
+
+http://localhost:9999/#/home
