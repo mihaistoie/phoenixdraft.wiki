@@ -8,3 +8,9 @@
 
   `npm install -g bower`
 
+## Retrieve the source code from SVN
+
+To retrieve the source code from SVN, you need to have a client for SVN installed. 
+Check out a working copy from `https://sermilsvn.salviadev.local/svn/Master/LOAN_IMMO/trunk/WebApp/phoenix`.
+
+
