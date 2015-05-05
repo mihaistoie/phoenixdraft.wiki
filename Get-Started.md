@@ -31,8 +31,8 @@ Check out from `https://sermilsvn.salviadev.local/svn/Master/LOAN_IMMO/trunk/Web
 # Install third-party libraries
 
 Run your command shell. Go in the folder `phoenix-seed`.
-``
-  npm install
 
+`
+  npm install
   bower install
-``
+`
