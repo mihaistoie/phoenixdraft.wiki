@@ -17,6 +17,7 @@ To do this run your command shell as Administrator(for Windows):
 `npm install -g grunt-cli`
 
 **5.Install [Bower](http://bower.io/).**
+
 To do this run your command shell as Administrator(for Windows):
 
 `npm install -g bower`
