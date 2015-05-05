@@ -33,5 +33,6 @@ Check out from `https://sermilsvn.salviadev.local/svn/Master/LOAN_IMMO/trunk/Web
 Run your command shell. Go in the folder `phoenix-seed`.
 ``
   npm install
+
   bower install
 ``
