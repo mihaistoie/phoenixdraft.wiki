@@ -46,3 +46,19 @@ Go in the folder `phoenix-seed` and run the following command:
 ```
 
 http://localhost:9999/#/home
+
+
+# Developpement tasks
+
+## Phoenix Client
+To rebuild the client library: 
+
+* Go in the folder `phoenix-client`
+* Run `grunt`
+
+## Phoenix Server
+
+
+
+
+
