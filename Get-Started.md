@@ -22,6 +22,9 @@ To do this run your command shell as Administrator(for Windows):
 
 `npm install -g bower`
 
+**6.Install [Less](http://lesscss.org/).**
+
+`npm install -g less`
 ## Retrieve the source code from SVN
 
 To retrieve the source code from SVN, you need to have a client for SVN installed. 
