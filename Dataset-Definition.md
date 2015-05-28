@@ -54,6 +54,13 @@ Example  for "odata" datasets:
 ```
 * ``$search`` Search settings for some (mgdis) odata providers. Otherwise we use params.$search
 
+```
+// search on single field
+"$search": {"field": "commune", "type": "string"}
+// search on multiple fields
+"$search": [{"field": "commune", "type": "string"}, {"field": "lbcommune", "type": "string"}]
+```
+
 * ``$url`` URI search part
 In the above example we use $url.idop to refer  the search part of url.(for /xxx?idop=1000   $url.idop = 1000)
 
