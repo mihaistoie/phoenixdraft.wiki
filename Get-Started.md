@@ -29,37 +29,29 @@ To do this run your command shell as Administrator(for Windows):
 
 To retrieve the source code from SVN, you need to have a client for SVN installed. 
 Check out from `https://sermilsvn.salviadev.local/svn/Master/LOAN_IMMO/trunk/WebApp/phoenix`.
+Make a copy of the folder `phoenix-seed` :  `my-application`
 
 
-# Install third-party libraries
+## Install third-party libraries
 
-Go in the folder `phoenix-seed` and run the following commands.
+Go in the folder `my-application` and run the following commands.
 
 ```
   npm install
   bower install
 ```
 
-# Stat the application server
+## Stat the application server
 
-Go in the folder `phoenix-seed` and run the following command:
+Go in the folder `my-application` and run the following command:
 
 ```
   iojs  app.js
 ```
+In your prefered browser go to the address `http://localhost:9999/#/home`
 
-http://localhost:9999/#/home
 
 
-# Developpement tasks
-
-## Phoenix Client
-To rebuild the client library: 
-
-* Go in the folder `phoenix-client`
-* Run `grunt`
-
-## Phoenix Server
 
 
 
