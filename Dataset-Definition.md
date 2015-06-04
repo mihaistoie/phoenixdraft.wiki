@@ -44,7 +44,8 @@ Example  for "odata" datasets:
     "$skip": 5,
     "$aggregation": "$count",
     "$search": {"field": "commune", "type": "string"},
-    "$orderby": "lib",      
+    "$orderby": "lib",
+    /*"$groupby": "commune", */
     "$filter": {
         "$left" : 'idop',
         "$op" : "eq",
@@ -60,6 +61,27 @@ Example  for "odata" datasets:
 "$search": {"field": "commune", "type": "string"}
 // search on multiple fields
 "$search": [{"field": "commune", "type": "string"}, {"field": "lbcommune", "type": "string"}]
+```
+* ``$aggregation`` and ``$groupby``
+```
+Example 1:
+
+   $aggregation:"$count as count",
+   $groupby:"commune"
+// result: 
+[{"commune": "PARIS", "count":10}, {"commune": "LYON", "count":20}]
+
+Example 2:
+   $aggregation:"$count as count",
+// result: 
+[{ "count":30}]
+
+Example 3:
+   $aggregation:"$count"
+// result: 
+30
+
+
 ```
 
 * ``$url`` URI search part
