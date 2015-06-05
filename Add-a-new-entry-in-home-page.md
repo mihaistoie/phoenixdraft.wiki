@@ -1,5 +1,6 @@
 1. Add a new link
-Open file /data/application/layouts/home.json
+
+Open file /data/application/layouts/home.json and add the entry `mylink`
 
 ```
 {
@@ -14,14 +15,12 @@ Open file /data/application/layouts/home.json
 				"links": {
 					"detail": {
 						"$page": "detail",
-						"$icon": "detail" 
+						"$icon": "detail"
 					},
-**
-                                        "mylink": {
+					"mylink": {
 						"$page": "mypage",
-						"$icon": "myicon" 
+						"$icon": "myicon"
 					}
-**
 				},
 				"data": {}
 			}
