@@ -9,4 +9,4 @@ New wiki
 
 * [Page Tasks] (./Page-Tasks)
 * [Widget Tasks] (./Widget-Tasks)
-* [Application Tasks] (./Widget-Tasks)
+* [Application Tasks] (./Application-Tasks)
