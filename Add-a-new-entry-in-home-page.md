@@ -1,4 +1,4 @@
-1. Add a link 
+###Add a link 
 
 Open file `/data/application/layouts/home.json` and add the entry `mylink`
 
@@ -30,4 +30,4 @@ Open file `/data/application/layouts/home.json` and add the entry `mylink`
 }
 ```
 
-2. Create a new [page](./Create-an-empty-page)
+###Create a new [page](./Create-an-empty-page)
