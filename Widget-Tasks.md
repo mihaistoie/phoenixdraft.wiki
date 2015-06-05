@@ -1,2 +1,3 @@
 
-* [Hello Word widget] (./Hello-Word-widget)
+* [Create a simple widget] (./Hello-Word-widget)
+
