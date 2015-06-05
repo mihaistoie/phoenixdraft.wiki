@@ -47,7 +47,7 @@ Example :
 //generated link: #/cities?city=London
 ```
 
-### Links on widgets
+### Links in widgets
 
 #### Links by url  
 
@@ -79,4 +79,28 @@ Example :
 <a href="#" data-phoenix-href="link://link1">Communes</a>
 <div data-phoenix-href="link://link1">Communes</div>
 ```
+#### Execute a link in javascript
 
+```
+//widget config
+"links": {
+   "link1": { 
+      "$page": "mypage",
+      "$search": [/*...*/]
+   }
+}
+```
+Execute linnk from Javascript:
+
+```
+$scope.component.executeLink("link://link1", {data: "COM", value: 10})
+
+// go to page
+#/mypage?data=COM&value=10
+```
+
+
+
+
+
+  
