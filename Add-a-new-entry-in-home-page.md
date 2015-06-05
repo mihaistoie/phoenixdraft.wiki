@@ -1,6 +1,6 @@
-1. Add a new link
+1. Add a link 
 
-Open file /data/application/layouts/home.json and add the entry `mylink`
+Open file `/data/application/layouts/home.json` and add the entry `mylink`
 
 ```
 {
@@ -29,3 +29,5 @@ Open file /data/application/layouts/home.json and add the entry `mylink`
 	"$type": "block"
 }
 ```
+
+2. Create a new [page](./Create-an-empty-page)
