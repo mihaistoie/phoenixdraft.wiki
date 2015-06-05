@@ -93,7 +93,7 @@ Example :
 Call link from Javascript:
 
 ```
-$scope.component.executeLink("link://link1", {data: "COM", value: 10})
+$scope.module.executeLink("link://link1", {data: "COM", value: 10});
 
 // goto page:  #/mypage?data=COM&value=10
 
