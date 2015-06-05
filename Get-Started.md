@@ -46,7 +46,7 @@ Go in the folder `my-application` and run the following commands.
 Go in the folder `my-application` and run the following command:
 
 ```
-  iojs  app.js
+  grunt
 ```
 In your prefered browser go to the address `http://localhost:9999/#/home`
 
