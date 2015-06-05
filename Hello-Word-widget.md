@@ -1,1 +1,40 @@
-sss
+Go in the folder `/public/application/widgets` and unzip the file  `/tutorials/hello.zip`.
+
+
+Code source: `hello.js`: 
+
+```
+//directive widget-hello
+(function ($p, local) {
+  'use-strict';
+  var app = local.angular.module($p.application.name);
+  app.directive('widgetHello', [function () {
+    return {
+      scope: {
+        props: '=',
+        data: '='
+      },
+      restrict: 'E',
+      templateUrl: './templates/hello.html'
+    };
+  }]);
+})(this.Phoenix, this);
+```
+
+Template : `templates/hello.html`: 
+
+```
+ <h3>Hello word !</h3>
+ <p>{{::data.view.$view.version}}</p>
+```
+Resources : `hello.json`: 
+
+```
+{
+  "$view": {
+      "version": "1.0.0"
+  }
+}
+
+```
+
