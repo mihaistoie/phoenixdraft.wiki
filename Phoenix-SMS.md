@@ -7,6 +7,6 @@
 
 New wiki
 
+* [Application Tasks] (./Application-Tasks)
 * [Page Tasks] (./Page-Tasks)
 * [Widget Tasks] (./Widget-Tasks)
-* [Application Tasks] (./Application-Tasks)
