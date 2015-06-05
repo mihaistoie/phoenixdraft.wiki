@@ -5,4 +5,4 @@
 * [Localisation] (./Localization)
 * [Icons] (./Icons)
 * [Add a new entry in home page] (./Add-a-new-entry-in-home-page)
-* [Create an empty page] (./Create-an-empty-page)
+* [Page Tasks] (./Page-Tasks)
