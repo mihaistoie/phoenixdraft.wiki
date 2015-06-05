@@ -41,6 +41,10 @@ Go in the folder `my-application` and run the following commands.
   bower install
 ```
 
+## Configiure proxy
+
+`/server/proxy.js`
+
 ## Stat the application server
 
 Go in the folder `my-application` and run the following command:
@@ -49,7 +53,6 @@ Go in the folder `my-application` and run the following command:
   grunt
 ```
 In your prefered browser go to the address `http://localhost:9999/#/home`
-
 
 
 
