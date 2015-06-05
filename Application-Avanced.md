@@ -1,0 +1,1 @@
+Take a look at `/public/application/core/core.js`
