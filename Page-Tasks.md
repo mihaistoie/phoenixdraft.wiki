@@ -1,0 +1,1 @@
+* [Create an empty page] (./Create-an-empty-page)
