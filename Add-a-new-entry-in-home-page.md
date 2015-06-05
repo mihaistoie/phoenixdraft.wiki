@@ -15,7 +15,13 @@ Open file /data/application/layouts/home.json
 					"detail": {
 						"$page": "detail",
 						"$icon": "detail" 
+					},
+**
+                                        "mylink": {
+						"$page": "mypage",
+						"$icon": "myicon" 
 					}
+**
 				},
 				"data": {}
 			}
