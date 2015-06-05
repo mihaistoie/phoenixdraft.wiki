@@ -25,7 +25,7 @@ Template : `templates/hello.html`:
 
 ```
  <h3>Hello word !</h3>
- <p>{{::data.view.$view.version}}</p>
+ <p class="bs-hello-color">{{::data.view.$view.version}}</p>
 ```
 Resources : `hello.json`: 
 
@@ -38,3 +38,11 @@ Resources : `hello.json`:
 
 ```
 
+Styles  : `/css/less/hello.less`: 
+
+```
+.bs-hello-color {
+	color: green;
+}
+
+```
