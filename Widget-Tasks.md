@@ -1,2 +1,2 @@
 
-* Hello word widget
+* [Hello Word widget] (./Hello-Word-widget)
