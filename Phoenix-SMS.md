@@ -4,3 +4,4 @@
 * [Links](./Links)
 * [Localisation] (./Localization)
 * [Icons] (./Icons)
+* [Add a new entry in home page] (./Add-a-new-entry-in-home-page)
