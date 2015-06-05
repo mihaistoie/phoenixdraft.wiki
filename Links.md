@@ -90,13 +90,13 @@ Example :
    }
 }
 ```
-Execute linnk from Javascript:
+Call link from Javascript:
 
 ```
 $scope.component.executeLink("link://link1", {data: "COM", value: 10})
 
-// go to page
-#/mypage?data=COM&value=10
+// goto page:  #/mypage?data=COM&value=10
+
 ```
 
 
