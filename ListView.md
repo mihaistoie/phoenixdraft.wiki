@@ -9,6 +9,12 @@ Declare an widget listview:
 			"cities": {},
 			"countries": {}
 		},
+		"links": {
+			"default": {
+				"$page":  "city-detail",
+				"$search": [{"left": "city","right": "$item.city" }]
+			}
+		},
 		"$type": "listview", //listview  widget
 		"data": {
 			"dataset": "cities", // dataset 
