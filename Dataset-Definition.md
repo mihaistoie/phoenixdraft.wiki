@@ -33,9 +33,12 @@ Supported datasets:
 * "menu" menu service (returns a json description of menu) 
 
 ### ``$params``
+
+#### ``$params`` for basic 
 For a "basic" dataset,  ``$params`` is always  null or undefined
 
-
+#### ``$params`` for Odata
+ 
 Example  for "odata" datasets: 
 
 ```
