@@ -5,7 +5,7 @@ To change application, edit the description of the page (by example `/data/mypag
 ```
 {
 	"name": "mypage",
-        "$title": "My page",
+	"$title": "My page",
 	"$items": [],
 	"$type": "block"
 }
