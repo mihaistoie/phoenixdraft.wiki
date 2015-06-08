@@ -96,10 +96,16 @@ In the above example we use $url.idop to refer  the search part of url.(for /xxx
 ```
 "$params": {
     "$url": "/api/rest/users"
-    "$query" { },
-    "$list": "."
+    "$query" { 
+        "userId": "{"type": "string", value:"$url.user"}",
+        "details" : 1
+     },
+    "$list": "list"
 }
+
+//GET  /api/rest/users?userId=toto&details=1
 ```
+
 
 
 ### ``$output``
