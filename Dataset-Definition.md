@@ -29,6 +29,7 @@ Example of dataset:
 Supported datasets: 
 * "basic" used for memory data
 * "odata" odata service 
+* "rest" Rest service 
 * "menu" menu service (returns a json description of menu) 
 
 ### ``$params``
