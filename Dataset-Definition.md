@@ -91,6 +91,17 @@ Example 3:
 * ``$url`` URI search part
 In the above example we use $url.idop to refer  the search part of url.(for /xxx?idop=1000   $url.idop = 1000)
 
+#### ``$params`` for rest 
+
+```
+"$params": {
+    "$url": "/api/rest/users"
+    "$query" { },
+    "$list": "."
+}
+```
+
+
 ### ``$output``
 
 Describes how  the result of dataset execution is mapped to output.
