@@ -14,7 +14,7 @@ Declare an widget listview:
 			"dataset": "cities", // dataset 
 			"search": true,      // show search 
 			"pagination": true,  // pagination 
-			"$type": "city"      // use list-
+			"$type": "city"      // use listviewitem-city directive to render an item
 		}
 	}
 }
