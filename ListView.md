@@ -26,7 +26,7 @@ Declare an widget listview:
 }
 
 ```
-`links.default`  -- page detail
+`links.default`  -- page detail (`#/city-detail?city=Paris`)
 
 [Back](./Widget-Tasks)
 
