@@ -9,12 +9,12 @@ Declare an widget listview:
 			"cities": {},
 			"countries": {}
 		},
-		"$type": "listview",
+		"$type": "listview", //listview  widget
 		"data": {
-			"dataset": "communes",
-			"search": true,
-			"pagination": true,
-			"$type": "commune"
+			"dataset": "cities", // dataset 
+			"search": true,      // show search 
+			"pagination": true,  // pagination 
+			"$type": "city"      // use list-
 		}
 	}
 }
