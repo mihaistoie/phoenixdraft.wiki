@@ -26,5 +26,7 @@ Declare an widget listview:
 }
 
 ```
+`links.default`  -- page detail
 
 [Back](./Widget-Tasks)
+
