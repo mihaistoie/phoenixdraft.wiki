@@ -41,7 +41,7 @@ Go in the folder `my-application` and run the following commands.
   bower install
 ```
 
-## Configiure proxy
+## Configure proxy
 
 `/server/proxy.js`
 
