@@ -20,6 +20,7 @@ Example of dataset:
     "$params": { }, /* input params binding for dataset */ 
     "$output": { }, /* output binding */,
     "$default": true, /* default dataset */,
+    "$autoselect": {"idop": "$mem.idop"}, /* find the item with idop="$mem.idop" and select it */, 
     "$emit": {...}, /* emit this event when an item is selected or the dataset is loaded*/ 
 
 }
