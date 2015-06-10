@@ -11,8 +11,9 @@ Code source: `hello.js`:
   app.directive('widgetHello', [function () {
     return {
       scope: {
-        props: '=',
-        data: '='
+        links: '=', // links
+        props: '=', // $title, $titleIsHidden, $height, data - see widget definition
+        data: '=' // data[dataset_name] or  data.view
       },
       restrict: 'E',
       templateUrl: './templates/hello.html'
