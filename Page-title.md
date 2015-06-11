@@ -1,6 +1,6 @@
 By default the title of page is the same as the application title.
 
-To change application, edit the description of the page (by example `/data/mypage.json`) and change the property `$title`. 
+To change application, edit the description of the page (by example `/application/ui/pages/mypage.json`) and change the property `$title`. 
 
 ```
 {
