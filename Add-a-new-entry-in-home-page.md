@@ -73,7 +73,7 @@ Go in the `public/application/widgets/home/` and modify files:
 
 * Angular directive file: `home.js`
 * Angular template file: `templates/home.html`
-* CSS: `css/less/*.less`
+* CSS: `css/*.less`
 * Images: `img/*.*`
 
 [Back](./Application-Tasks)
