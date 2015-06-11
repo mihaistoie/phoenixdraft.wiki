@@ -1,7 +1,7 @@
-Go in the folder `/public/application/widgets` and unzip the file  `/tutorials/hello.zip`.
+Go in the folder `/application/widgets` and create a folder `hello`.
 
 
-Code source: `hello.js`: 
+Code file : `/application/widgets/hello/hello.js`: 
 
 ```
 //directive widget-hello
@@ -22,13 +22,13 @@ Code source: `hello.js`:
 })(this.Phoenix, this);
 ```
 
-Template : `templates/hello.html`: 
+Template : `/application/widgets/hello/hello.html`: 
 
 ```
  <h3>Hello word !</h3>
  <p class="bs-hello-color">{{::data.view.$view.version}}</p>
 ```
-Resources : `hello.json`: 
+Localisation: ``/application/widgets/hello/hello.json`: 
 
 ```
 {
@@ -39,7 +39,7 @@ Resources : `hello.json`:
 
 ```
 
-Styles  : `/css/less/hello.less`: 
+Styles  : ``/application/widgets/hello/css/hello.less`: 
 
 ```
 .bs-hello-color {
