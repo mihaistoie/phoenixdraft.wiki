@@ -1,1 +1,1 @@
-Take a look at `/public/application/core/core.js`
+Take a look at `/application/widgets/core/core.js`
