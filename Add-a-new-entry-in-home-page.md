@@ -75,3 +75,5 @@ Go in the `public/application/widgets/home/` and modify files:
 * Angular template file: `templates/home.html`
 * CSS: `css/less/*.less`
 * Images: `img/*.*`
+
+[Back](./Application-Tasks)
