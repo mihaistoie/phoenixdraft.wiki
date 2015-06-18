@@ -3,10 +3,10 @@
     "titles": {
         "title": "Température moyenne mensuelle",
         "valuesTitle": "Temperature (°C)",
-		"seriesTitle": "Ville"
+	"seriesTitle": "Ville"
 		
     },
-    "cols": [ { "title": "Mois" }, { "title": "Tokyo" }, { "title": "New York" }, { "title": "Berlin" }, { "title": "London" } ],
+    "cols": [ { "label": "Mois" }, { "label": "Tokyo" }, { "label": "New York" }, { "label": "Berlin" }, { "label": "London" } ],
     "rows": [
         [ "Jan", 7.0, -0.2, -0.9, 3.9 ],
         [ "Feb", 6.9, 0.8, 0.6, 4.2 ],
@@ -29,7 +29,7 @@
     "titles": {
         "title": "Performance de l'entreprise"
     },
-    "cols": [ { "title": "Année" }, { "title": "Ventes" }, { "title": "Dépenses" } ],
+    "cols": [ { "label": "Année" }, { "label": "Ventes" }, { "label": "Dépenses" } ],
     "rows": [
         [ "2013", 1000, 400 ],
         [ "2014", 1170, 460 ],
