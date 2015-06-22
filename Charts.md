@@ -3,7 +3,7 @@
     "titles": {
         "title": "Température moyenne mensuelle",
         "valuesTitle": "Temperature (°C)",
-	"seriesTitle": "Ville"
+        "seriesTitle": "Ville"
 		
     },
     "cols": [ { "label": "Mois" }, { "label": "Tokyo" }, { "label": "New York" }, { "label": "Berlin" }, { "label": "London" } ],
