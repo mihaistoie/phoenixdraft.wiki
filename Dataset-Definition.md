@@ -101,7 +101,7 @@ In the above example we use $url.idop to refer  the search part of url.(for /xxx
         "userId": "{"type": "string", value:"$url.user"}",
         "details" : 1
      },
-    "$list": "list"
+    "$list": "list" //obsolete don't use it == $output = {documents: "$data.list"}
 }
 
 //GET  /api/rest/users?userId=toto&details=1
