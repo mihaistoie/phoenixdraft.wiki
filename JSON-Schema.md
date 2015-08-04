@@ -47,15 +47,17 @@
 
 ```
 {
-  type: "object",
-  properties: {
-    Code: {
-       type: "string"
-    },
-    Title: {
-       type: "string"
-    }
+	type: "object",
+	properties: {
+		Code: {
+			type: "string"
+		},
+		Title: {
+			type: "string"
+		}
+	}
 }
+
 
 ```
 
@@ -82,6 +84,9 @@
 			type: "string"
 		},
 		PostalCode: {
+			type: "string"
+		},
+                codeCountry: {
 			type: "string"
 		}
 	}
