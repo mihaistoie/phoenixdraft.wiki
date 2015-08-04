@@ -28,12 +28,11 @@
               $reference: {
                   entity: "Country",
                   mapping : { 
-                      "codeCountry":  "Code"
-                  },
-                  filter: {}
+                      "countryCode":  "Code"
+                  }
               }
-           }
-           codeCountry: {
+           },
+           countryCode: {
               type: "string"
            }
        }
@@ -76,7 +75,7 @@
 			$reference: {
 				entity: "Country",
 				mapping: {
-					"codeCountry": "Code"
+					"countryCode": "Code"
 				}
 			}
 		},
@@ -86,7 +85,7 @@
 		PostalCode: {
 			type: "string"
 		},
-        codeCountry: {
+        countryCode: {
 			type: "string"
 		}
 	}
