@@ -2,43 +2,70 @@
 
 ```
 {
-  type: "object",
-  properties: {
-    FirstName: {
-       type: "string"
-    },
-    LastName: {
-       type: "string"
-    },
-    Gender: {
-       type: "string",
-       enum: ['M', 'F'],
-       $enumNames: ['Male', 'Female'] //extention
-    },
-    Address: {
-       //composition
-       type: "object",
-       properties: {
-           Country: {
-              type: "object",
-              properties: {
-                 Code: {type: "string"},
-                 Title: {type: "string"}
-              },
-              $reference: {
-                  entity: "Country",
-                  mapping : { 
-                      "countryCode":  "Code"
-                  }
-              }
-           },
-           countryCode: {
-              type: "string"
-           }
-       }
-       
-    }
-  }
+	type: "object",
+	properties: {
+		FirstName: {
+			type: "string"
+		},
+		LastName: {
+			type: "string"
+		},
+		Gender: {
+			type: "string",
+			enum: ['M', 'F'],
+			$enumNames: ['Male', 'Female'] //extention
+		},
+		Address: {
+			//composition
+			type: "object",
+			properties: {
+				Country: {
+					type: "object",
+					properties: {
+						Code: { type: "string" },
+						Title: { type: "string" }
+					},
+					$reference: {
+						entity: "Country",
+						mapping: {
+							"countryCode": "Code",
+							"City": null
+						}
+					}
+				},
+				City: {
+					type: "object",
+					properties: {
+						Code: { type: "string" },
+						PostalCode: { type: "string" }
+					},
+					$reference: {
+						entity: "City",
+						mapping: {
+							"cityCode": "Code",
+							"postalCode": "PostalCode"
+						},
+						filter: {
+							op: "=",
+							left: "countryCode",
+							right: "{{countryCode}}"
+						}
+					}
+				},
+
+				countryCode: {
+					type: "string"
+				},
+				cityCode: {
+					type: "string"
+				},
+				postalCode: {
+					type: "string"
+				}
+			}
+
+		}
+	}
 }
 ```
 
