@@ -1,3 +1,5 @@
+Json schema for User
+
 ```
 {
   type: "object",
@@ -11,12 +13,36 @@
     Gender: {
        type: "string",
        enum: ['M', 'F'],
-       enumNames: ['Male', 'Female'],
+       $enumNames: ['Male', 'Female'] //extention
     },
     Address: {
        //composition
-       type: "object"
-    },
+       type: "object",
+       properties: {
+           Country: {
+              type: "object",
+              properties: {
+                 Code: {type: "string"},
+                 Title: {type: "string"}
+              },
+              $reference: {
+                  entity: "Country",
+                  mapping : { 
+                      "codeCountry":  "Code"
+                  },
+                  filter: {}
+              }
+           }
+           codeCountry: {
+              type: "string"
+           }
+       }
+       
+    }
   }
 }
+```
+
+Json schema for User
+
 ```
