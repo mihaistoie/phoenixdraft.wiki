@@ -45,6 +45,7 @@ Example  for "odata" datasets:
 ```
 "$params": {
     "$entity": "SPO_MARCHE", /* "$entity": {"type":"string" "value": "SPO_MARCHE"} */
+    /* "$entityId": {} */ 
     "$top": 4,               /* "$top": { "type":"int" "value": 4} */
     "$skip": 5,
     "$aggregation": "$count",
@@ -55,9 +56,7 @@ Example  for "odata" datasets:
         "$left" : 'idop',
         "$op" : "eq",
         "$right" : {"type": "string", value:"$url.idop"}
-    },
-    /* "$entityId": {} */
-
+    }
 }
 ```
 * ``$search`` Search settings for some (mgdis) odata providers. Otherwise we use params.$search
