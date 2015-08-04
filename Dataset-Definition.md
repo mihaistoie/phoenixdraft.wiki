@@ -142,8 +142,8 @@ Custom mapping:
 
 ```
 
-### ``$emit`` &&  ``$updateMem``
-For ``odata`` datasets when en resource is selected or loaded, dataset can emit an event or can update a global variable.
+### ``$emit`` &&  ``$updateMem`` &&   ``$updateLocal``
+For ``odata`` datasets when en resource is selected or loaded, dataset can emit an event or can update a global/local variable.
 
 Example: 
 
@@ -160,16 +160,23 @@ Example:
     // when an item is selected dataset emits "item-selected"
     "$changed": {
            $name: "item-selected",
-           $updateMem": { ... }
+           $updateMem": { ... },
+           $updateLocal": { ... }
      }
 }
 ```
-"$updateMem": {}, /* update a global memory variable when item is selected */ 
+"$updateMem": {}, /* update a global memory variable ($mem) when item is selected */ 
+"$updateMem": {}, /* update a module local variable ($local)  when item is selected */ 
 
 Example: 
 
 ```
 "$updateMem": {
+   "code": "$item.code", // $item is the selected item
+   "title": "$item.tile"
+}
+
+"$updateLocal": {
    "code": "$item.code", // $item is the selected item
    "title": "$item.tile"
 }
