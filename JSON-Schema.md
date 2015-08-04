@@ -1,3 +1,4 @@
+```
 {
   type: "object",
   properties: {
@@ -18,3 +19,4 @@
     },
   }
 }
+```
