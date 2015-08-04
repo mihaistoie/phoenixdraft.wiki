@@ -86,9 +86,10 @@
 		PostalCode: {
 			type: "string"
 		},
-                codeCountry: {
+        codeCountry: {
 			type: "string"
 		}
 	}
 }
+
 ```
