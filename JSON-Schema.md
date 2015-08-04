@@ -8,6 +8,7 @@
 	type: "object",
 	properties: {
 		FirstName: {
+                        title:"Prenom",
 			type: "string"
 		},
 		LastName: {
