@@ -44,8 +44,8 @@ Example  for "odata" datasets:
 
 ```
 "$params": {
-    "entity": "SPO_MARCHE", /* "entity": {"type":"string" "value": "SPO_MARCHE"} */
-    "$top": 4,              /* "$top": { "type":"int" "value": 4} */
+    "$entity": "SPO_MARCHE", /* "$entity": {"type":"string" "value": "SPO_MARCHE"} */
+    "$top": 4,               /* "$top": { "type":"int" "value": 4} */
     "$skip": 5,
     "$aggregation": "$count",
     "$search": {"field": "commune", "type": "string"},
@@ -56,7 +56,7 @@ Example  for "odata" datasets:
         "$op" : "eq",
         "$right" : {"type": "string", value:"$url.idop"}
     },
-    /* "entityId": {} */
+    /* "$entityId": {} */
 
 }
 ```
