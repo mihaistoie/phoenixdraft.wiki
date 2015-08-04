@@ -35,9 +35,7 @@
 					title: "Prenom",
 					type: "string"
 				},
-				LastName: {
-					type: "string"
-				},
+				LastName: {type: "string"},
 				Gender: {
 					type: "string",
 					enum: ['M', 'F'],
@@ -47,20 +45,10 @@
 					//composition
 					type: "object",
 					properties: {
-						countryCode: {
-							type: "string",
-
-						},
-						countryTitle: {
-							type: "string"
-
-						},
-						cityCode: {
-							type: "string"
-						},
-						postalCode: {
-							type: "string"
-						}
+						countryCode: {type: "string",},
+						countryTitle: {type: "string"},
+						cityCode: { type: "string"},
+						postalCode: {type: "string"}
 					}
 
 				}
