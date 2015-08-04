@@ -165,8 +165,8 @@ Example:
      }
 }
 ```
-"$updateMem": {},  /* update a global memory variable ($mem) when item is selected */ 
-"$updateMem": {},  /* update a module local variable ($local)  when item is selected */ 
+"$updateMem": {},  //update a global memory variable ($mem) when item is selected 
+"$updateMem": {},  //update a module local variable ($local)  when item is selected 
 
 Example: 
 
