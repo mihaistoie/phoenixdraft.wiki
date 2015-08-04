@@ -55,7 +55,8 @@ Example  for "odata" datasets:
         "$left" : 'idop',
         "$op" : "eq",
         "$right" : {"type": "string", value:"$url.idop"}
-    }
+    },
+    /* "entityId": {} */
 
 }
 ```
