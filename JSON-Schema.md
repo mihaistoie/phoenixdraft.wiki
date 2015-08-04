@@ -6,6 +6,23 @@
 ```
 {
 	type: "object",
+        lookups: {
+                                 Country: {
+					type: "object",
+					properties: {
+						Code: { type: "string" },
+						Title: { type: "string" }
+					},
+					$reference: {
+						entity: "Country",
+						mapping: {
+							"countryCode": "Code",
+                                                        "countryTitle": "Title",
+							"codePostal": ""
+						}
+					}
+				},
+        },
 	properties: {
 		FirstName: {
                         title:"Prenom",
@@ -23,20 +40,6 @@
 			//composition
 			type: "object",
 			properties: {
-				Country: {
-					type: "object",
-					properties: {
-						Code: { type: "string" },
-						Title: { type: "string" }
-					},
-					$reference: {
-						entity: "Country",
-						mapping: {
-							"countryCode": "Code",
-							"City": null
-						}
-					}
-				},
 				City: {
 					type: "object",
 					properties: {
@@ -47,6 +50,7 @@
 						entity: "City",
 						mapping: {
 							"cityCode": "Code",
+                                                           
 							"postalCode": "PostalCode"
 						},
 						filter: {
@@ -58,7 +62,12 @@
 				},
 
 				countryCode: {
-					type: "string"
+				     type: "string",
+                                     
+        			},
+				countryTitle: {
+				     type: "string"
+                                       
 				},
 				cityCode: {
 					type: "string"
