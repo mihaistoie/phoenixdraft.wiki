@@ -1,4 +1,4 @@
-Json schema for User
+### Json schema for User
 
 ```
 {
@@ -43,6 +43,47 @@ Json schema for User
 }
 ```
 
-Json schema for User
+### Json schema for Country
 
+```
+{
+  type: "object",
+  properties: {
+    Code: {
+       type: "string"
+    },
+    Title: {
+       type: "string"
+    }
+}
+
+```
+
+### Json schema for City
+
+```
+{
+	type: "object",
+	properties: {
+		Country: {
+			type: "object",
+			properties: {
+				Code: { type: "string" },
+				Title: { type: "string" }
+			},
+			$reference: {
+				entity: "Country",
+				mapping: {
+					"codeCountry": "Code"
+				}
+			}
+		},
+		Code: {
+			type: "string"
+		},
+		PostalCode: {
+			type: "string"
+		}
+	}
+}
 ```
