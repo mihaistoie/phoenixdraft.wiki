@@ -5,6 +5,20 @@
 
 ```
 {
+    type: "object",
+	properties: {
+		FirstName: {
+			title: "Prenom",
+			type: "string"
+		},
+		LastName: { type: "string" },
+		Gender: {
+			type: "string",
+			enum: ['M', 'F'],
+			enumNames: ['Male', 'Female'] //extention
+		},
+		Address: {
+			//composition
 			type: "object",
 			lookups: {
 				Country: {
@@ -30,30 +44,16 @@
 				}
 
 			},
-			properties: {
-				FirstName: {
-					title: "Prenom",
-					type: "string"
-				},
-				LastName: {type: "string"},
-				Gender: {
-					type: "string",
-					enum: ['M', 'F'],
-					$enumNames: ['Male', 'Female'] //extention
-				},
-				Address: {
-					//composition
-					type: "object",
-					properties: {
-						countryCode: {type: "string",},
-						countryTitle: {type: "string"},
-						cityCode: { type: "string"},
-						postalCode: {type: "string"}
-					}
+            properties: {
+                countryCode: { type: "string", },
+                countryTitle: { type: "string" },
+                cityCode: { type: "string" },
+                postalCode: { type: "string" }
+            }
 
-				}
-			}
-		}
+        }
+    }
+}
 ```
 
 ### Json schema for Country
