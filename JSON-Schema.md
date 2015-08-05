@@ -79,27 +79,22 @@
 ```
 {
 	type: "object",
-	properties: {
+	lookups: {
 		Country: {
-			type: "object",
-			properties: {
-				Code: { type: "string" },
-				Title: { type: "string" }
-			},
-			$reference: {
-				entity: "Country",
-				mapping: {
-					"countryCode": "Code"
-				}
+			entity: "Country",
+			mapping: {
+				"countryCode": "Code"
 			}
-		},
+		}
+	},
+	properties: {
 		Code: {
 			type: "string"
 		},
 		PostalCode: {
 			type: "string"
 		},
-        countryCode: {
+		countryCode: {
 			type: "string"
 		}
 	}
