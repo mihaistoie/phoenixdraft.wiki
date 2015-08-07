@@ -1,3 +1,3 @@
 Json schema extentions:
 
-[Lookups](./lll)
+[Lookups](./JSON-Schema---Lookups)
