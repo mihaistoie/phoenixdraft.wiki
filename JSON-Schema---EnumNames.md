@@ -13,7 +13,7 @@ This keyword would provide short, meaningful names for each enum entry.
 		Gender: {
 			type: "string",
 			enum: ['M', 'F'],
-			enumNames: ['Male', 'Female'] 
+			**enumNames**: ['Male', 'Female'] 
 		}
 	}
 }
