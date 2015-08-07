@@ -19,10 +19,12 @@
 		FirstName: {
 			isMandatory: true,
 			isHidden: false,
+			isReadOnly: false,
 			idDisabled: false
 		},
 		LastName: {
 			isMandatory: true,
+			isReadOnly: false,
 			isHidden: false,
 			idDisabled: false
 
