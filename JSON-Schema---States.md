@@ -1,4 +1,4 @@
-### ` States`
+### ` States` in schema
 
 ```
 {
@@ -33,5 +33,30 @@
 
 }
 
+```
+### ` States` in payload
+
+{
+	FirstName: "John",
+	LastName: "Doe",
+	Gender: "M",
+	Address: {
+		Country: "US",
+		CountryTitle: "United States of America",
+		$states: {
+			CountryTitle: { isReadOnly: true }
+		}
+	},
+	$states: {
+		FirstName: {
+			isMandatory: true
+		},
+		LastName: {
+			isMandatory: true
+		}
+
+	}
+}
 
 ```
+
