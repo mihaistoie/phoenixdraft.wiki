@@ -22,6 +22,8 @@
 			type: "object",
 			lookups: {
 				Country: {
+					cache: false,
+                                        pagination: true,
 					entity: "Country",
 					primaryKey: "Code", // comma separated
 					mapping: {
