@@ -23,6 +23,7 @@
 			lookups: {
 				Country: {
 					entity: "Country",
+					primaryKey: "Code", // comma separated
 					mapping: {
 						"countryCode": "Code",
 						"countryTitle": "Title",
