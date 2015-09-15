@@ -33,6 +33,7 @@
 				},
 				City: {
 					entity: "City",
+					primaryKey: "countryCode,Code,PostalCode",
 					mapping: {
 						"cityCode": "Code",
 						"postalCode": "PostalCode"
