@@ -143,6 +143,32 @@ Custom mapping:
 
 ```
 
+### ``$transform``
+
+Use a javascript function to map dataset result to output.
+
+Let's assume that result is: 
+```
+{
+   "name": "John"
+}
+```
+
+Custom mapping: 
+
+```
+ var customTransform = function (data) {
+    return {nom: data.name};
+ }
+ Phoenix.customData.register("datasets.transform.MyTransform",customTransform );
+
+"$transform": "MyTransform"
+
+// Output: 
+{"nom": "John"}
+
+```
+
 ### ``$emit`` &&  ``$updateMem`` &&   ``$updateLocal``
 For ``odata`` datasets when en resource is selected or loaded, dataset can emit an event or can update a global/local variable.
 
