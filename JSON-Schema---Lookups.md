@@ -86,6 +86,7 @@
 	lookups: {
 		Country: {
 			entity: "Country",
+			primaryKey: "Code",
 			mapping: {
 				"countryCode": "Code"
 			}
