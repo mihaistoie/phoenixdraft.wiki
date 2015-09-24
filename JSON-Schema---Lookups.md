@@ -90,7 +90,15 @@
 	type: "object",
 	lookups: {
 		Country: {
-			entity: "Country",
+			data: {
+				$params: {
+					$url: "/api/rest/codif",
+					$query: {
+						table: "Products"
+					}
+				},
+				$output: { documents: "$data.value" }
+			},
 			primaryKey: "Code",
 			mapping: {
 				"countryCode": "Code"
