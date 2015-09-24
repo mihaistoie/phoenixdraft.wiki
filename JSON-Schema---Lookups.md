@@ -5,7 +5,7 @@
 
 ```
 {
-    type: "object",
+	type: "object",
 	properties: {
 		FirstName: {
 			title: "Prenom",
@@ -22,9 +22,14 @@
 			type: "object",
 			lookups: {
 				Country: {
-					pagination: true, 
-					cache: false, /* Can be true only if pargination = false */
-					entity: "Country",
+					data: {
+						$type: "odata",
+						$pagination: true,
+						$cache: false, /* Can be true only if pargination = false */
+						$params: {
+							$entity: "Country",	
+						}
+					},
 					primaryKey: "Code", // comma separated
 					mapping: {
 						"countryCode": "Code",
@@ -48,15 +53,15 @@
 				}
 
 			},
-            properties: {
-                countryCode: { type: "string", },
-                countryTitle: { type: "string" },
-                cityCode: { type: "string" },
-                postalCode: { type: "string" }
-            }
+			properties: {
+				countryCode: { type: "string", },
+				countryTitle: { type: "string" },
+				cityCode: { type: "string" },
+				postalCode: { type: "string" }
+			}
 
-        }
-    }
+		}
+	}
 }
 ```
 
