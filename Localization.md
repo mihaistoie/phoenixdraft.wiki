@@ -26,6 +26,7 @@ Examples:
 ```
 {{date | shortdate}} // '2013-06-10T00:00:00Z' --> 6/10/2013
 {{date | longdate}}  // '2013-06-10T00:00:00Z' --> 10 June, 2013
+{{date | monthyear}}  // '2013-06-10T00:00:00Z' --> June 2013
 ```
 
 ### Formating numbers and dates in Javascript
@@ -35,23 +36,24 @@ Example:
 ```
 (function ($p) {
     var amount = 1289.33;
-    console.log($p.locale.money(amount)); // 1 289.33
-    console.log($p.locale.money(amount, true)); // $ 1 289.33
+    console.log($p.ulocale.money(amount)); // 1 289.33
+    console.log($p.ulocale.money(amount, true)); // $ 1 289.33
 
     var number = 1289.3323;
-    console.log($p.locale.decimal(number, 2)); // 1 289.33
-    console.log($p.locale.decimal(number, 3, '%')); // $ 1 289.332%
+    console.log($p.ulocale.decimal(number, 2)); // 1 289.33
+    console.log($p.ulocale.decimal(number, 3, '%')); // $ 1 289.332%
 
     var date = '2013-06-10T00:00:00Z';
-    console.log($p.locale.shortDate(date)); // 6/10/2013
-    console.log($p.locale.longDate(date)); // 10 June, 2013
+    console.log($p.ulocale.shortDate(date)); // 6/10/2013
+    console.log($p.ulocale.longDate(date)); // 10 June, 2013
+    console.log($p.ulocale.monthYear(date)); // June 2013
 
 })(Phoenix);
 ```
 
 ### Avanced formating numbers and dates in Javascript
 
-`$l.locale.format`
+`$l.ulocale.format`
 
 Example:
 ```
@@ -66,10 +68,10 @@ var a = [
          { amount:1253.111,  title: "B", date : "2014-12-01T00:00:00Z"}
  ];
 
-$l.locale.format(desc, o);
+$l.ulocale.format(desc, o);
 // o =  { amount="$ 1 253.11", title="A", date="12/31/2014"}
 
-$l.locale.format(desc, a);
+$l.ulocale.format(desc, a);
 // a = [{ amount="$ 1 253.11", title="A", date="12/31/2014"}, 
 //      { amount="$ 1 253.11", title="B", date="12/1/2014"}]
 ```
