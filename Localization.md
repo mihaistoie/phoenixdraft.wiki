@@ -14,7 +14,7 @@ Examples:
 {{amount | money:true}} // 1289.33 --> $1 289.33
 
 {{number | decimal }}        // 1289.332 --> 1 289.33
-{{number | decimal:3,'%'}}   // 1289.3323 --> 1 289.332%
+{{number | decimal:3:'%'}}   // 1289.3323 --> 1 289.332%
 ```
 ### Format Dates
 
