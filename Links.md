@@ -12,6 +12,7 @@ Example of link:
 ```
 "operation": {
     "$page": "avancement",  /* link to page avancement */,
+    "$module": "obb",  /* link to an another module(application)  */,
     "$pageMobile": "avancement-mobile",  /* link to page avancement (for smartphones) */,
     "$pageTablet": "avancement-tablet",  /* link to page avancement (for tablets) */,
     "$icon": "camera/..." 
