@@ -15,6 +15,7 @@ Example of dataset:
 "data1": {
     "$type": "basic/odata/...",  /* type of dataset */
     "$method": "GET",
+    "$module": "AnalyseOffre",
     "$data": null, /* default data*/
      // list of events that triggers  execution of dataset
     "$triggers": ["$load", "user-op-changed"], 
