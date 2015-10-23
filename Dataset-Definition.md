@@ -18,6 +18,7 @@ Example of dataset:
     "$data": null, /* default data*/
      // list of events that triggers  execution of dataset
     "$triggers": ["$load", "user-op-changed"], 
+    "$condition": "$url.create", /* dataset is executed only if $condition is true */ 
     "$params": { }, /* input params binding for dataset */ 
     "$output": { }, /* output binding */,
     "$transform": { }, /* custom output binding */,
