@@ -178,4 +178,4 @@
 ### Pagination
 ### Cache
 
-[Back to JSON Scheama](./JSON-Schema)
+[Back to JSON Schema](./JSON-Schema)
