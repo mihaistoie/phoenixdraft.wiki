@@ -72,15 +72,15 @@ Example  for "odata" datasets:
 "$search": [{"field": "commune", "type": "string"}, {"field": "lbcommune", "type": "string"}]
 ```
 * ``$aggregation`` and ``$groupby``
-```
-Example 1:
+```javascript
+//Example 1:
 
    $aggregation:"$count as count",
    $groupby:"commune"
 // result: 
 [{"commune": "PARIS", "count":10}, {"commune": "LYON", "count":20}]
 
-Example 2:
+//Example 2:
    $aggregation:"$count as count",
 // result: 
 [{ "count":30}]
@@ -190,8 +190,8 @@ Example:
     // when an item is selected dataset emits "item-selected"
     "$changed": {
            $name: "item-selected",
-           $updateMem": { ... },
-           $updateLocal": { ... }
+           $updateMem": { /*... */ },
+           $updateLocal": { /*... */ }
      }
 }
 ```
