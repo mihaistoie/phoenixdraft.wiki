@@ -1,5 +1,3 @@
-#Get started
-
 ## Install 
 
 ### Download and install [Git](http://git-scm.com/)
