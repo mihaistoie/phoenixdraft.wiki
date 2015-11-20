@@ -1,5 +1,6 @@
 ```
 {
+	type: "object",
 	datasets: {
 		"countries": {
 			$type: "odata",
