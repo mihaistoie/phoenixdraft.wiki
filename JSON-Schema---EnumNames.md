@@ -19,3 +19,24 @@ This keyword would provide short, meaningful names for each enum entry.
 }
 
 ```
+### Enums by reference
+
+{
+	type: "object",
+	enums: {
+		Gender: {
+			type: "codif"
+		}
+	},
+	properties: {
+		FirstName: {
+			title: "Prenom",
+			type: "string"
+		},
+		LastName: { type: "string" },
+		Gender: {
+			type: "string",
+			$enumref: "Gender"
+		}
+	}
+}
