@@ -65,7 +65,7 @@ Example  for "odata" datasets:
 ```
 * ``$search`` Search settings for some (mgdis) odata providers. Otherwise we use params.$search
 
-```
+```javascript
 // search on single field
 "$search": {"field": "commune", "type": "string"}
 // search on multiple fields
@@ -189,9 +189,9 @@ Example:
     },
     // when an item is selected dataset emits "item-selected"
     "$changed": {
-           $name: "item-selected",
-           $updateMem": { /*... */ },
-           $updateLocal": { /*... */ }
+           "$name": "item-selected",
+           "$updateMem": { /*... */ },
+           "$updateLocal": { /*... */ }
      }
 }
 ```
