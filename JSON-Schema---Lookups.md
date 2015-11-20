@@ -127,6 +127,54 @@
 
 ```
 
+### Lookups using enums
+```
+{
+  "type": "object",
+  "enums": {
+    "Marche": { "type": "codif" },
+    "Strate": { "type": "codif" },
+    "TypeOrga": { "type": "codif" }
+  },
+  "lookups": {
+    "typeOrga": {
+      "data": {
+        "$type": "enum",
+        "$enumref": "TypeOrga",
+        "$params": {
+          "$filter": {
+            "$left": "parent",
+            "$op": "eq",
+            "$right": {
+              "type": "string",
+              "value": "$context.marche"
+            }
+          }
+        }
+      },
+      "primaryKey": "code",
+      "mapping": {
+        "typeOrga": "code"
+      }
+    }
+  },
+  "properties": {
+    "marche": {
+      "title": "Type",
+      "type": "string",
+      "$enumref": "Marche"
+    },
+    "typeOrga": {
+      "title": "Organisation",
+      "type": "string"
+    }
+  }
+
+}
+```
+
+
+
 ### Pagination
 ### Cache
 
