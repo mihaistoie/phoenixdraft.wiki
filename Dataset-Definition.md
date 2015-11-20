@@ -1,7 +1,7 @@
 Each widget can have one or more datasets: 
 
 
-```json
+```javascript
 "datasets": {
    "data1": { "$type": "odata" /*.. */},
    "data2": { "$type": "odata" /*.. */}
@@ -11,7 +11,7 @@ Each widget can have one or more datasets:
 Example of dataset: 
 
 
-```json
+```javascript
 "data1": {
     "$type": "basic/odata/...",  /* type of dataset */
     "$method": "GET",
