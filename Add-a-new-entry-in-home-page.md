@@ -1,6 +1,6 @@
 ###1. Add a link 
 
-Open file `/application/ui/pages/home.json` and add the entry `mylink`
+Open file `/src/{{app_name}}/ui/pages/home.json` and add the entry `mylink`
 
 ```
 {
@@ -33,7 +33,7 @@ Open file `/application/ui/pages/home.json` and add the entry `mylink`
 ###2. Create a new [page](./Create-an-empty-page)
 
 ###3. Title of the link
-Open file `/application/widgets/home/home.json` and add the title of link: 
+Open file `/src/{{app_name}}/widgets/home/home.json` and add the title of link: 
  
 ```
 {
@@ -49,7 +49,7 @@ Open file `/application/widgets/home/home.json` and add the title of link:
 
 ###4. Icon of the link
 
-In file `/application/ui/pages/home.json` you can specify the icon of the link using `$icon`.
+In file `/src/{{app_name}}/ui/pages/home.json` you can specify the icon of the link using `$icon`.
 
 ```
 "mylink": {
@@ -59,7 +59,7 @@ In file `/application/ui/pages/home.json` you can specify the icon of the link u
 ``` 
 
 * Create an image (by example `icon_menu_myicon.png`) and  and put it in `public/application/widgets/home/img`.
-* Add  a ccs class in `public/application/widgets/home/css/less/home.less` :
+* Add  a ccs class in `/src/{{app_name}}/widgets/home/css/home.less` :
 
 ```
 .bs-ds-item-icon.myicon {
@@ -69,9 +69,9 @@ In file `/application/ui/pages/home.json` you can specify the icon of the link u
 
 ###4. Avanced 
 
-Go in the `public/application/widgets/home/` and modify files: 
+Go in the `/src/{{app_name}}/widgets/home/` and modify files: 
 
-* Angular directive file: `home.js`
+* Angular directive file: `home.ts`
 * Angular template file: `templates/home.html`
 * CSS: `css/*.less`
 * Images: `img/*.*`
