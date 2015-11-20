@@ -1,11 +1,14 @@
-Go in the folder `/application/widgets` and create a folder `hello`.
+Go in the folder `/src/{app_name}/widgets` and create a folder `hello`.
 
 
-Code file : `/application/widgets/hello/hello.js`: 
+Code file : `/src/{app_name}/widgets/hello/hello.ts`: 
 
 ```
 //directive widget-hello
-(function ($p, local) {
+/// <reference path="../../../../public/libs/phoenix-cli/dist/phoenix.d.ts" />
+/// <reference path="../../../../public/libs/phoenix-cli/typings/angularjs/angular.d.ts" />
+namespace Phoenix {
+  export module oob_ao {
   'use-strict';
   var app = local.angular.module($p.application.name);
   app.directive('widgetHello', [function () {
@@ -19,7 +22,9 @@ Code file : `/application/widgets/hello/hello.js`:
       templateUrl: './templates/hello.html'
     };
   }]);
-})(this.Phoenix, this);
+  }
+}
+
 ```
 
 Template : `/application/widgets/hello/hello.html`: 
