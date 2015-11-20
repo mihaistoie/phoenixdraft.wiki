@@ -1,6 +1,6 @@
 ```
 {
-        $schema: "query",
+	$schema: "query",
 	type: "object",
 	datasets: {
 		"countries": {
