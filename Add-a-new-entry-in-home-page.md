@@ -58,7 +58,7 @@ In file `/src/{{app_name}}/ui/pages/home.json` you can specify the icon of the l
 }
 ``` 
 
-* Create an image (by example `icon_menu_myicon.png`) and  and put it in `public/application/widgets/home/img`.
+* Create an image (by example `icon_menu_myicon.png`) and  and put it in `/src/{{app_name}}/widgets/home/img`.
 * Add  a ccs class in `/src/{{app_name}}/widgets/home/css/home.less` :
 
 ```
