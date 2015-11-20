@@ -45,7 +45,7 @@ For a "basic" dataset,  ``$params`` is always  null or undefined
  
 Example  for "odata" datasets: 
 
-```
+```javascript
 "$params": {
     "$module": "AnalyseOffre",
     "$entity": "SPO_MARCHE", /* "$entity": {"type":"string" "value": "SPO_MARCHE"} */
@@ -98,7 +98,7 @@ In the above example we use $url.idop to refer  the search part of url.(for /xxx
 
 #### ``$params`` for rest 
 
-```
+```javascript
 "$params": {
     "$url": "/api/rest/users"
     "$query" { 
@@ -118,14 +118,14 @@ In the above example we use $url.idop to refer  the search part of url.(for /xxx
 Describes how  the result of dataset execution is mapped to output.
 
 Let's assume that result is: 
-```
+```javascript
 {
    "name": "John"
 }
 ```
 No mapping: 
 
-```
+```javascript
 "$output": null
 
 // Output: 
@@ -136,7 +136,7 @@ No mapping:
 
 Custom mapping: 
 
-```
+```javascript
 "$output": {
    "nom": "$data.name" // $data is result of dataset execution
 }
@@ -151,7 +151,7 @@ Custom mapping:
 Use a javascript function to map dataset result to output.
 
 Let's assume that result is: 
-```
+```javascript
 {
    "name": "John"
 }
@@ -159,7 +159,7 @@ Let's assume that result is:
 
 Custom mapping: 
 
-```
+```javascript
  var customTransform = function (data) {
     return {nom: data.name};
  }
@@ -177,7 +177,7 @@ For ``odata`` datasets when en resource is selected or loaded, dataset can emit 
 
 Example: 
 
-```
+```javascript
 //simple
 "$emit": "item-selected" // when an item is selected dataset emits "item-selected"
 
@@ -200,7 +200,7 @@ Example:
 
 Example: 
 
-```
+```javascript
 "$updateMem": {
    "code": "$item.code", // $item is the selected item
    "title": "$item.tile"
