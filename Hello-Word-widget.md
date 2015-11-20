@@ -33,7 +33,7 @@ Template : `/src/{app_name}/widgets/hello/hello.html`:
  <h3>Hello word !</h3>
  <p class="bs-hello-color">{{::data.view.$view.version}}</p>
 ```
-Localisation: ``/application/widgets/hello/hello.json`: 
+Localisation: `/src/{app_name}/widgets/hello/hello.json`: 
 
 ```
 {
