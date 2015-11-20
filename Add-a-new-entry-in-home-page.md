@@ -2,7 +2,7 @@
 
 Open file `/src/{{app_name}}/ui/pages/home.json` and add the entry `mylink`
 
-```
+```json
 {
 	"name": "home",
 	"$theme": "main",
@@ -35,7 +35,7 @@ Open file `/src/{{app_name}}/ui/pages/home.json` and add the entry `mylink`
 ###3. Title of the link
 Open file `/src/{{app_name}}/widgets/home/home.json` and add the title of link: 
  
-```
+```json
 {
 	"$view": {
 		"titlepage": "Bienvenue dans notre gamme Mobilité",
