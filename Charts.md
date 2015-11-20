@@ -24,7 +24,7 @@
 }
 ```
 
-```
+```json
 {
     "titles": {
         "title": "Performance de l'entreprise"
