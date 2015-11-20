@@ -42,3 +42,5 @@ This keyword would provide short, meaningful names for each enum entry.
 	}
 }
 ```
+
+[Back to JSON Schema](./JSON-Schema)
