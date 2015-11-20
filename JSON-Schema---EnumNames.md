@@ -21,6 +21,7 @@ This keyword would provide short, meaningful names for each enum entry.
 ```
 ### Enums by reference
 
+```
 {
 	type: "object",
 	enums: {
@@ -40,3 +41,4 @@ This keyword would provide short, meaningful names for each enum entry.
 		}
 	}
 }
+```
