@@ -1,4 +1,4 @@
-```
+```json
 {
 	type: "object",
 	datasets: {
