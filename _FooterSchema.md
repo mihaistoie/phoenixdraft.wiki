@@ -1,1 +1,1 @@
-[JSON Schema](./JJSON-Schema)
+[JSON Schema](./JSON-Schema)
