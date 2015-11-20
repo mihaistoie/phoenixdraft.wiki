@@ -24,10 +24,8 @@
 				Country: {
 					data: {
 						$type: "odata",
-						$pagination: true,
-						$cache: false, /* Can be true only if pargination = false */
 						$params: {
-							$entity: "Country",	
+							$entity: "Country",
 						}
 					},
 					primaryKey: "Code", // comma separated
@@ -39,16 +37,24 @@
 					}
 				},
 				City: {
-					entity: "City",
+					data: {
+						$type: "odata",
+						$params: {
+							$entity: "City",
+							$filter: {
+								op: "=",
+								left: "countryCode",
+								right: "{{countryCode}}"
+							}
+
+						}
+
+					},
+
 					primaryKey: "countryCode,Code,PostalCode",
 					mapping: {
 						"cityCode": "Code",
 						"postalCode": "PostalCode"
-					},
-					filter: {
-						op: "=",
-						left: "countryCode",
-						right: "{{countryCode}}"
 					}
 				}
 
@@ -63,6 +69,7 @@
 		}
 	}
 }
+
 ```
 
 ### Json schema for Country
