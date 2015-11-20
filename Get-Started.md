@@ -1,59 +1,81 @@
-## Prerequisites 
+#Get started
 
-**1. Download and install [Git](http://git-scm.com)**
+## Install 
 
-**2. Tell git to use https instead of git protocol**
+### Download and install [Git](http://git-scm.com/)
 
-Many corporate firewalls blocks the git protocol, causing tools like bower to fail without jumping through some hoops.The solution is to tell git to always use https instead of git by running the following command:
+### Tell git to use https instead of git protocol (Many corporate firewalls blocks the git protocol)
 
 `git config --global url."https://".insteadOf git://`
 
-**3. Download and install [Iojs](https://iojs.org/fr/)  or [NodeJS](https://nodejs.org/)**
+### Download and install [Nodejs](https://nodejs.org/)
 
-**4. Install [Grunt](http://gruntjs.com/).** 
+### Install [Grunt](http://gruntjs.com/)
 
-To do this run your command shell as Administrator(for Windows):
-  
 `npm install -g grunt-cli`
 
-**5.Install [Bower](http://bower.io/).**
-
-To do this run your command shell as Administrator(for Windows):
+### Install [Bower](http://bower.io/).
 
 `npm install -g bower`
 
-**6.Install [Less](http://lesscss.org/).**
+### Install Less.
 
 `npm install -g less`
-## Retrieve the source code from SVN
 
-To retrieve the source code from SVN, you need to have a client for SVN installed. 
-Check out from `https://sermilsvn.salviadev.local/svn/Master/LOAN_IMMO/trunk/WebApp/phoenix`.
-Make a copy of the folder `phoenix-seed` :  `my-application`
+### Install [Typescript](http://www.typescriptlang.org/)
 
+`npm install -g typescript`
+
+## Configure Git to store user and password [once]
+
+### Tell Git to store your credentials permanently
+
+From command line run: 
+
+`git config --global credential.helper store`
+
+
+### Create a personal access token for your Visual Studio Online account :
+
+* Sign in to your Visual Studio Online account (http://salvia.visualstudio.com).
+* Go to your team project's home page and open your profile (right corner click on user and my profile).
+* Go to in the security tab (left corner)
+* Create a new personal access token 
+
+### Retrieve the source code from Git
+
+If user and password for salvia.visualstudio.com are already stored run: 
+
+`git clone https://salvia.visualstudio.com/DefaultCollection/PhenixJS/_git/phoenix-seed`
+
+If user and password for salvia.visualstudio.com are not already stored run:
+
+`git clone https://username:token@salvia.visualstudio.com/DefaultCollection/PhenixJS/_git/phoenix-seed`
 
 ## Install third-party libraries
 
-Go in the folder `my-application` and run the following commands.
-
 ```
-  npm install
-  bower install
+cd  phoenix-seed
+npm install
+bower install
 ```
 
-## Configure proxy
+## Compile
 
-`/server/proxy.js`
+### Compile all modules
 
-## Stat the application server
+`grunt`
 
-Go in the folder `my-application` and run the following command:
+### Compile one module
 
-```
-  grunt
-```
-In your prefered browser go to the address `http://localhost:9999/#/home`
+`grunt -module seed`
 
+### Deploy
 
+`grunt -deploy`
+
+## Start the server
+
+`node app`
 
 [Back to wiki] (./Phoenix-SMS)
