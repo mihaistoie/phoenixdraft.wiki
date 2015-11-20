@@ -3,7 +3,7 @@ Go in the folder `/src/{app_name}/widgets` and create a folder `hello`.
 
 Code file : `/src/{app_name}/widgets/hello/hello.ts`: 
 
-```
+```typescript
 /// <reference path="../../../../public/libs/phoenix-cli/dist/phoenix.d.ts" />
 /// <reference path="../../../../public/libs/phoenix-cli/typings/angularjs/angular.d.ts" />
 namespace Phoenix {
