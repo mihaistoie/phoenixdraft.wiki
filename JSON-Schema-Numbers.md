@@ -17,5 +17,5 @@ Quantity: {
     "exclusiveMaximum": true,
     "exclusiveMinimum": true
 }
-
+```
 [Back to JSON Schema](./JSON-Schema)
