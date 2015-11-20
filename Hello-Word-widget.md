@@ -29,13 +29,13 @@ namespace Phoenix {
 
 Template : `/src/{app_name}/widgets/hello/hello.html`: 
 
-```
+```html
  <h3>Hello word !</h3>
  <p class="bs-hello-color">{{::data.view.$view.version}}</p>
 ```
 Localisation: `/src/{app_name}/widgets/hello/hello.json`: 
 
-```
+```json
 {
   "$view": {
       "version": "1.0.0"
@@ -46,7 +46,7 @@ Localisation: `/src/{app_name}/widgets/hello/hello.json`:
 
 Styles  : ``/src/{app_name}/widgets/css/hello.less`: 
 
-```
+```css
 .bs-hello-color {
 	color: green;
 }
