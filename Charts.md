@@ -1,4 +1,4 @@
-```
+```json
 {
     "titles": {
         "title": "Température moyenne mensuelle",
