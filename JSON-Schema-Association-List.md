@@ -3,6 +3,7 @@
 	"type": "object",
 	"datasets": {
 		"countries": {
+                        "$load": "auto",
 			"$type": "odata",
 			"$params": {
 				"$entity": "Country",
