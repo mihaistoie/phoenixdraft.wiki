@@ -13,7 +13,7 @@
 	properties: {
 		documents: {
 			type: "array",
-			reference: "",
+			reference: true,
 			item: {
 				type: "object"
 				/* */
