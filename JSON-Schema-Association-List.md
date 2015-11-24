@@ -1,21 +1,21 @@
 ```javascript
 {
-	type: "object",
-	datasets: {
+	"type": "object",
+	"datasets": {
 		"countries": {
-			$type: "odata",
-			$params: {
-				$entity: "Country",
-				$top: 10
+			"$type": "odata",
+			"$params": {
+				"$entity": "Country",
+				"$top": 10
 			}
 		}
 	},
-	properties: {
-		documents: {
-			type: "array",
-			reference: true,
-			item: {
-				type: "object"
+	"properties": {
+		"documents": {
+			"type": "array",
+			"reference": true,
+			"item": {
+				"type": "object"
 				/* */
 			}
 		}
