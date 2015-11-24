@@ -13,7 +13,7 @@
 	"properties": {
 		"documents": {
 			"type": "array",
-			"reference": "countries",
+			"$reference": "countries",
 			"item": {
 				"type": "object"
 				/* */
