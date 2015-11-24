@@ -13,7 +13,7 @@
 	"properties": {
 		"documents": {
 			"type": "array",
-			"reference": true,
+			"reference": "countries",
 			"item": {
 				"type": "object"
 				/* */
