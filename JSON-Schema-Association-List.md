@@ -3,8 +3,9 @@
 	"type": "object",
 	"datasets": {
 		"countries": {
-                        "$load": "auto",
+			"$main": true,
 			"$type": "odata",
+			"$method": "GET",
 			"$params": {
 				"$entity": "Country",
 				"$top": 10
