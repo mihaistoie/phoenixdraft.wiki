@@ -1,7 +1,7 @@
 ```javascript
 {
 	"type": "object",
-	"datasets": {
+	"datasources": {
 		"countries": {
 			"$main": true,
 			"$type": "odata",
