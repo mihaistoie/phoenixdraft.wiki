@@ -16,7 +16,7 @@
 		"documents": {
 			"type": "array",
 			"$reference": "countries",
-			"item": {
+			"items": {
 				"type": "object"
 				/* */
 			}
