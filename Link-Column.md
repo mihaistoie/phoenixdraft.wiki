@@ -43,23 +43,32 @@ Form:
 
 ```json
 {
-  "type": "block",
-  "$items": [
-	{
-	  "$bind": "documents",
-	  "$widget": "basicgrid",
-	  "options": {
-		"border": true,
-		"columns": [
-		  {
-			"$bind": "firstName",
-		  }
-		]
-	  }
-	}
-  ]
+    "type": "block",
+    "$items": [
+        {
+            "$bind": "documents",
+            "$widget": "basicgrid",
+            "options": {
+                "border": true,
+                "columns": [
+                    {
+                        "$bind": "firstName",
+                        "$link": {
+                            "$page": "edit-user",
+                            "module": "admin",
+                            "$search": [
+                                {
+                                    "left": "id",
+                                    "right": "$item.id"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
 }
-
 ```
 
 
