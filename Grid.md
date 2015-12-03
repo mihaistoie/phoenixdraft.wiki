@@ -1,4 +1,4 @@
-The Widget grid is used to show an array relationship like a grid.
+The Widget grid is used to show an array relationship as a grid.
 
 * [Basic example] (Basic Grid)
 * [Expression column](Expression column)
