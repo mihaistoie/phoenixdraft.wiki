@@ -23,6 +23,10 @@ Schema:
             "items": {
                 "type": "object",
                 "properties": {
+                    "id": {
+                        "title": "Id (Primary key)",
+                        "type": "number"
+                    },
                     "firstName": {
                         "title": "First Name",
                         "type": "string"
