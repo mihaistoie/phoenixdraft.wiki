@@ -1,1 +1,1 @@
-Show an Odata list
+* [Show an Odata list](link)
