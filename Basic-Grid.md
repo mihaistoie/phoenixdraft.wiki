@@ -9,7 +9,8 @@ Grid Options:
 		"border": false,
 		"selectCell": false,
 		"selectLine": false,
-		"headerIsHidden": false,
+		"headerIsHidden": false
+		"align": "middle",
 		"columns": []
 	}
 }
