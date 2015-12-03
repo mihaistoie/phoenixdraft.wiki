@@ -62,7 +62,7 @@ Form:
                 "border": true,
                 "columns": [
                     {
-                        "$bind": "$links.remove",
+                        "$bind": "$links.edit",
                         "options": {
                             "icon": "pencil",
                             "button": true
