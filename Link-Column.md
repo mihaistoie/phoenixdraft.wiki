@@ -59,7 +59,7 @@ Form:
                         "$bind": "firstName",
                         "$link": {
                             "$page": "edit-user",
-                            "module": "admin",
+                            "$module": "admin",
                             "$search": [
                                 {
                                     "left": "id",
