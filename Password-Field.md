@@ -23,18 +23,13 @@ Form:
 
 ```json
 {
-  "$type": "block",
+  "type": "block",
   "$items": [
     {
-      "type": "block",
-      "$items": [
-        {
-          "$bind": "password"
-        },
-        {
-          "$bind": "$$password"
-        }
-      ]
+      "$bind": "password"
+    },
+    {
+      "$bind": "$$password"
     }
   ]
 }
