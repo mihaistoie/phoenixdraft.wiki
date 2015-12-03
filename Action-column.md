@@ -62,16 +62,10 @@ Form:
                 "border": true,
                 "columns": [
                     {
-                        "$bind": "firstName",
-                        "$link": {
-                            "$page": "edit-user",
-                            "$module": "admin",
-                            "$search": [
-                                {
-                                    "left": "id",
-                                    "right": "$item.id"
-                                }
-                            ]
+                        "$bind": "$links.remove",
+                        "options": {
+                            "icon": "pencil",
+                            "button": true
                         }
                     }
                 ]
@@ -79,9 +73,6 @@ Form:
         }
     ]
 }
-```
-
-
-
+```								
 
 [Back to Grid](./Grid)
