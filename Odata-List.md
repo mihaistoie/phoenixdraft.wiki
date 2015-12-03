@@ -1,6 +1,6 @@
 Schema: 
 
-```
+```json
 {
     "type": "object",
     "datasources": {
