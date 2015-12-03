@@ -41,7 +41,7 @@ Schema:
 
 Form:
 
-```
+```json
 {
   "type": "block",
   "$items": [
