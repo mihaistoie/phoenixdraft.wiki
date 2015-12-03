@@ -6,7 +6,7 @@
 		"horizontalScroll": false,
 		"border": false,
 		"selectCell": false,
-		"selectLine": false
+		"selectLine": false,
 		"headerIsHidden": false,
 		"columns": []
 	}
