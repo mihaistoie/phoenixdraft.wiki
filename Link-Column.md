@@ -75,5 +75,7 @@ Form:
 }
 ```
 
+Generated link:  ``<a data-phoenix-href="link://$link?id=25">John</a>``.
+
 
 [Back to Grid](./Grid)
