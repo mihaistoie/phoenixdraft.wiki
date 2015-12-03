@@ -1,3 +1,5 @@
+Grid Options:
+
 ```json
 {
 	"$bind": "Courbes",
