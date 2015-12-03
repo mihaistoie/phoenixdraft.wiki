@@ -74,5 +74,16 @@ Form:
     ]
 }
 ```								
+Code:
 
+```javascript
+function(action, model, form) {
+    switch (action.property) {
+        case "documents.$item.$links.edit":
+            let item = action.actionParams;
+            console.log(item.firstName); 
+            break;
+    }
+}
+```
 [Back to Grid](./Grid)
