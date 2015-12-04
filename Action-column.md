@@ -51,7 +51,7 @@ Schema:
 
 Form:
 
-```json
+```javascript
 {
     "type": "block",
     "$items": [
@@ -60,12 +60,15 @@ Form:
             "$widget": "basicgrid",
             "options": {
                 "border": true,
+                "align": "middle",
                 "columns": [
                     {
                         "$bind": "$links.edit",
                         "options": {
                             "icon": "pencil",
-                            "button": true
+                            "button": true,    
+                            "type": "default", //default/danger/info/important/primary/warning
+                            "size": "lg"       //sm/normal/lg default sm
                         }
                     }
                 ]
