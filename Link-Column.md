@@ -1,5 +1,3 @@
-Not working
-
 Schema: 
 
 ```json
@@ -77,7 +75,7 @@ Form:
 }
 ```
 
-Generated link:  ``<a data-phoenix-href="link://$link?id=25">John</a>``.
+Generated link:  ``<a data-phoenix-href="link://$link>John</a>``.
 
 
 [Back to Grid](./Grid)
