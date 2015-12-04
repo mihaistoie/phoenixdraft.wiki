@@ -57,15 +57,17 @@ Form:
                 "columns": [
                     {
                         "$bind": "firstName",
-                        "$link": {
-                            "$page": "edit-user",
-                            "$module": "admin",
-                            "$search": [
-                                {
-                                    "left": "id",
-                                    "right": "$item.id"
-                                }
-                            ]
+                        "options": {
+                            "$link": {
+                                "$page": "edit-user",
+                                "$module": "admin",
+                                "$search": [
+                                    {
+                                        "left": "id",
+                                        "right": "$item.id"
+                                    }
+                                ]
+                            }
                         }
                     }
                 ]
