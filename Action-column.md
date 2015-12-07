@@ -23,6 +23,7 @@ Schema:
             "$reference": "users",
             "items": {
                 "type": "object",
+                "primaryKey": "id",
                 "properties": {
                     "id": {
                         "title": "Id (Primary key)",
