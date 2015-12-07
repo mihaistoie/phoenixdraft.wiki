@@ -66,7 +66,7 @@ Form:
                     {
                         "$bind": "firstName",
                         "options": {
-                            "width": "0%"
+                            "width": "100%"
                         }
                     },
                     {
