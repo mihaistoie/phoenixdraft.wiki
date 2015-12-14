@@ -5,7 +5,7 @@ $scope.onModelToolChange = function(action, model, form) {
     switch (action.property) {
         case "$links.refresh":
             //get the form "test" and call the method $refresh
-            let lf = form.formManager.formByName("test");
+            let lf = ui.FormManager().formByName("test");
             if (lf) {
                 lf.$model.$refresh();
             }
