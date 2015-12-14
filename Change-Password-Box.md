@@ -3,7 +3,7 @@ Schema
 {
 	"type": "object",
 	"properties": {
-		"oldPassword": { "title": "Old Password", "type": "string", "format": "password", "capabilities": { noConfirming: true } },
+		"oldPassword": { "title": "Old Password", "type": "string", "format": "password", "capabilities": { "noConfirming": true } },
 		"password": { "title": "New Password", "type": "string", "format": "password" }
 	},
 	"states": {
