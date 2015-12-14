@@ -1,3 +1,5 @@
+![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/Password.png)
+
 Schema 
 ```json
 {
