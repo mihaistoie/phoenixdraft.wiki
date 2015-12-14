@@ -1,3 +1,9 @@
+Type = String
+![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/enum-filtered-1.png)
+
+Type = Number
+![](https://raw.github.com/mihaistoie/phoenixdraft/master/images/enum-filtered-2.png)
+
 ```javascript
 $(function () {
 	var layout = {
