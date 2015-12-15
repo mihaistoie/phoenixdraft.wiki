@@ -10,8 +10,10 @@ Grid Options:
 			"vertical": false
 		},
 		"border": false,
-		"selectCell": false,
-		"selectLine": false,
+		"selecting": {
+			"cell": false,
+			"row": false
+		},
 		"headerIsHidden": false,
 		"align": "middle",
 		"columns": []
