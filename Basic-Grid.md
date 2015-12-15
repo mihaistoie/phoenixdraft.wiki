@@ -5,7 +5,10 @@ Grid Options:
 	"$bind": "Courbes",
 	"$widget": "basicgrid",
 	"options": {
-		"horizontalScroll": false,
+		"scrolling": {
+			"horizontal": false,
+			"vertical": false
+		},
 		"border": false,
 		"selectCell": false,
 		"selectLine": false,
