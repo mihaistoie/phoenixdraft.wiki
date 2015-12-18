@@ -1,4 +1,4 @@
-This keyword would provide short, meaningful names for each enum entry.
+
 
 ```
 {
