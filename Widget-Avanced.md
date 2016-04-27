@@ -6,7 +6,7 @@
         //"$height": 100, 
         "datasets": {},
         "links": {}, 
-        "schema": "widget-schema",    // captions
+        "$resources": "widget-resources",    // captions
         "$type": "directive_angular", // widget
         // widget options
         "data": {
